@@ -1,82 +1,54 @@
-//
-//  CheckScannerSwiftUIScannerView.swift
-//  ScanbotSDK Examples
-//
-//  Pure-SwiftUI counterpart of `CheckScannerViewController`.
-//
-
 import SwiftUI
 import ScanbotSDK
 
 struct CheckScannerSwiftUIScannerView: View {
-
-    // The label to present the scanning status updates.
-    @State private var statusText: String = ""
-
-    // The scanner view model backing the `SBSDKScannerView` below. It owns the camera session, the
-    // scanner configuration and the frame-engine state, and is the SwiftUI equivalent of the
-    // Classic UI `SBSDKCheckScannerViewController`.
-    @State private var viewModel: SBSDKCheckScannerViewModel = {
-
-        // Create a configuration with `detectAndCropDocument` to extract the check image.
-        let configuration = SBSDKCheckScannerConfiguration(documentDetectionMode: .detectAndCropDocument)
-
-        let model = try! SBSDKCheckScannerViewModel(scannerConfiguration: configuration)
-
-        // Customize the default accepted check types as needed.
-        // For this example we will use the following types of check.
-        model.configuration.acceptedCheckTypes = [.usaCheck, .uaeCheck, .fraCheck, .isrCheck,
-                                                  .kwtCheck, .ausCheck, .indCheck, .canCheck]
-        return model
-    }()
+    @State private var statusText = ""
+    @State private var capturedImage: UIImage?
+    @State private var errorMessage: String?
+    @State private var captureHighResolution = true
 
     var body: some View {
-        ZStack(alignment: .top) {
-
-            // Embed the `SBSDKCheckScannerViewModel`-driven camera/detection UI.
-            SBSDKScannerView(model: viewModel)
-
-            Text(statusText)
-                .padding()
-                .background(.black.opacity(0.6))
-                .foregroundColor(.white)
-                .cornerRadius(8)
-                .padding()
-        }
-        // Subscribe to the frame engine's result/failure events. This replaces
-        // `SBSDKCheckScannerViewControllerDelegate`.
-        .onReceive(viewModel.frameEngine.events) { event in
-            switch event {
-            case .capturedResult(let result, _), .validResult(let result, _):
-                // Process the scanned result.
-
-                // Get the cropped image.
-                let croppedImage = try? result.croppedImage?.toUIImage()
-
-            case .everyFrame:
-                // Fired for every processed frame, regardless of validity; nothing to do here.
-                break
-
-            case .failure(let error):
-                // Handle the error.
-                print("Error scanning check: \(error.localizedDescription)")
+        SBSDKCheckScannerView(
+            configuration: { model in
+                model.configuration.scannerConfiguration = SBSDKCheckScannerConfiguration(
+                    documentDetectionMode: .detectAndCropDocument)
+                model.configuration.acceptedCheckTypes = [.usaCheck, .uaeCheck, .fraCheck, .isrCheck,
+                                                         .kwtCheck, .ausCheck, .indCheck, .canCheck]
+            },
+            cameraPermissionDeniedContent: { AnyView(Text("Enable camera access in Settings to scan checks.")) },
+            onScan: { result, isHighRes in
+                capturedImage = try? result.croppedImage?.toUIImage()
+                statusText = isHighRes ? "High-resolution check scanned" : "Check scanned"
+            },
+            onFailure: { errorMessage = $0.localizedDescription },
+            onStateChange: { state in
+                switch state {
+                case .searching: statusText = "Looking for the check"
+                case .capturing: statusText = "Capturing the check"
+                case .energySaving: statusText = "Energy saving mode"
+                case .paused: statusText = "Recognition paused"
+                @unknown default: statusText = ""
+                }
+            },
+            shouldScanCheck: { capturedImage == nil },
+            shouldCaptureHighResImage: { _ in captureHighResolution }
+        )
+        .overlay(alignment: .top) {
+            VStack {
+                Text(errorMessage ?? statusText)
+                Toggle("Capture high-resolution image", isOn: $captureHighResolution)
             }
+            .padding()
+            .background(.regularMaterial)
         }
-        // Subscribe to state changes, mirroring the `didChangeState` delegate callback.
-        .onReceive(viewModel.frameEngine.publisher(for: \.state, options: [.initial, .new])) { state in
-
-            // Update status label according to status
-            switch state {
-            case .searching:
-                statusText = "Looking for the check"
-            case .capturing:
-                statusText = "Capturing the check"
-            case .energySaving:
-                statusText = "Energy saving mode"
-            case .paused:
-                statusText = "Recognition paused"
-            @unknown default:
-                fatalError()
+        .overlay(alignment: .bottom) {
+            if let capturedImage {
+                VStack {
+                    Image(uiImage: capturedImage).resizable().scaledToFit().frame(height: 200)
+                    Button("Scan Again") { self.capturedImage = nil }
+                }
+                .padding()
+                .background(.regularMaterial)
             }
         }
     }

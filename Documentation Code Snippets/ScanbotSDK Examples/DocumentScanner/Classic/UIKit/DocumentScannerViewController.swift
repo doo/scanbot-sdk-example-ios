@@ -20,6 +20,7 @@ class DocumentScannerViewController: UIViewController {
         self.scannerViewController = SBSDKDocumentScannerViewController(parentViewController: self,
                                                                         parentView: self.view,
                                                                         delegate: self)
+        scannerViewController?.viewModel.configuration.straighteningParameters.straighteningMode = .straighten
     }
 }
 

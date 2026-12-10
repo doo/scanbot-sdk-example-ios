@@ -35,6 +35,9 @@ struct DocumentScannerSwiftUIScannerView: View {
                     .padding()
             }
         }
+        .onAppear {
+            viewModel.configuration.straighteningParameters.straighteningMode = .straighten
+        }
         // Subscribe to the frame engine's result/failure events. This replaces
         // `SBSDKDocumentScannerViewControllerDelegate`.
         .onReceive(viewModel.frameEngine.events) { event in
