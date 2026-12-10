@@ -440,7 +440,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1300;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					2878D92027185E530045F7EE = {
 						CreatedOnToolsVersion = 13.0;
@@ -778,7 +778,7 @@
 			repositoryURL = "https://github.com/doo/scanbot-sdk-ios-spm.git";
 			requirement = {
 				kind = exactVersion;
-				version = "11.0.0-RC8";
+				version = "11.0.0-RC9";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

@@ -29,11 +29,7 @@ struct CreditCardScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2CreditCardScannerView(configuration: SBSDKUI2CreditCardScannerScreenConfiguration(), completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2CreditCardScannerView(configuration: SBSDKUI2CreditCardScannerScreenConfiguration(), completion: handle)
     }
     
     private func handle(result: SBSDKUI2CreditCardScannerUIResult?, error: Error?) {

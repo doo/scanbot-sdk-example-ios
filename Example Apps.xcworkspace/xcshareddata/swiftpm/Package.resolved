@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/doo/scanbot-sdk-ios-spm.git",
       "state" : {
-        "revision" : "db717c6220720cd62f1043b866ce8dff1546e261",
-        "version" : "11.0.0-RC8"
+        "revision" : "6b2830a445d24bb0da3ccd0820647a5ef521090d",
+        "version" : "11.0.0-RC9"
       }
     }
   ],

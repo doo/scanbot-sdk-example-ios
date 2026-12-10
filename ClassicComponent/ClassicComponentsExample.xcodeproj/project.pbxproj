@@ -416,7 +416,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1220;
-				LastUpgradeCheck = 1620;
+				LastUpgradeCheck = 2720;
 				ORGANIZATIONNAME = "doo GmbH";
 				TargetAttributes = {
 					9ED845801AE670CC008B2731 = {
@@ -799,7 +799,7 @@
 			repositoryURL = "https://github.com/doo/scanbot-sdk-ios-spm.git";
 			requirement = {
 				kind = exactVersion;
-				version = "11.0.0-RC8";
+				version = "11.0.0-RC9";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
