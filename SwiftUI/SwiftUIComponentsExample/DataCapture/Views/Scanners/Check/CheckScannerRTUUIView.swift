@@ -29,12 +29,8 @@ struct CheckScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2CheckScannerView(configuration: SBSDKUI2CheckScannerScreenConfiguration(),
-                                                   completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2CheckScannerView(configuration: SBSDKUI2CheckScannerScreenConfiguration(),
+                                           completion: handle)
     }
     
     private func handle(result: SBSDKUI2CheckScannerUIResult?, error: Error?) {

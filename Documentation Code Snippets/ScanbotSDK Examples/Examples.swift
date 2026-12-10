@@ -52,6 +52,7 @@ enum ExampleCategory: String, CaseIterable {
                     CameraDeviceViewController.self,
                     ExampleHostingViewController<CameraDeviceSwiftUIView>.self,
                     ZoomingImageScrollViewViewController.self,
+                    ExampleHostingViewController<ZoomingImageSwiftUIView>.self,
                     MockCameraViewController.self,
                     ExampleHostingViewController<MockCameraSwiftUIView>.self]
             
@@ -95,6 +96,7 @@ enum ExampleCategory: String, CaseIterable {
                     ExampleHostingViewController<DocumentCleanupCustomUISwiftUIView>.self,
                     DocumentScannerViewController.self,
                     ExampleHostingViewController<DocumentScannerSwiftUIScannerView>.self,
+                    ExampleHostingViewController<DocumentScannerCustomUISwiftUIView>.self,
                     ScanOnImageCroppingUIViewController.self,
                     ExampleHostingViewController<ScanOnImageCroppingUISwiftUIView>.self,
                     DirectDocumentDetectionViewController.self,
@@ -140,6 +142,7 @@ enum ExampleCategory: String, CaseIterable {
                     ExampleHostingViewController<BarcodesSheetModeUI2SwiftUIView>.self,
                     BarcodeScannerViewController.self,
                     ExampleHostingViewController<BarcodeScannerSwiftUIScannerView>.self,
+                    ExampleHostingViewController<BarcodeScannerCustomUISwiftUIView>.self,
                     BarcodesBatchViewController.self,
                     ExampleHostingViewController<BarcodesBatchSwiftUIView>.self,
                     BarcodesOverlayViewController.self,
@@ -332,6 +335,7 @@ extension BarcodePaletteUI2SwiftUIView: ExampleSwiftUIView {}
 extension BarcodeRawResultHandlingSwiftUIView: ExampleSwiftUIView {}
 extension BarcodeScanAndCountSwiftUIView: ExampleSwiftUIView {}
 extension BarcodeScannerSwiftUIScannerView: ExampleSwiftUIView {}
+extension BarcodeScannerCustomUISwiftUIView: ExampleSwiftUIView {}
 extension BarcodeScannerSwiftUIView: ExampleSwiftUIView {}
 extension BarcodeUserGuidanceUI2SwiftUIView: ExampleSwiftUIView {}
 extension BarcodeViewFinderUI2SwiftUIView: ExampleSwiftUIView {}
@@ -394,6 +398,7 @@ extension DocumentReorderScreenUI2SwiftUIView: ExampleSwiftUIView {}
 extension DocumentReviewScreenUI2SwiftUIView: ExampleSwiftUIView {}
 extension DocumentScannerMigrationSwiftUIView: ExampleSwiftUIView {}
 extension DocumentScannerSwiftUIScannerView: ExampleSwiftUIView {}
+extension DocumentScannerCustomUISwiftUIView: ExampleSwiftUIView {}
 extension DocumentScannerSwiftUIView: ExampleSwiftUIView {}
 extension DocumentScanningScreenUI2SwiftUIView: ExampleSwiftUIView {}
 extension DocumentSinglePageUI2SwiftUIView: ExampleSwiftUIView {}
@@ -450,3 +455,4 @@ extension VINScannerSwiftUIView: ExampleSwiftUIView {}
 extension VINScanningScreenUI2SwiftUIView: ExampleSwiftUIView {}
 extension VINTopBarUI2SwiftUIView: ExampleSwiftUIView {}
 extension VINUserGuidanceUI2SwiftUIView: ExampleSwiftUIView {}
+extension ZoomingImageSwiftUIView: ExampleSwiftUIView {}
