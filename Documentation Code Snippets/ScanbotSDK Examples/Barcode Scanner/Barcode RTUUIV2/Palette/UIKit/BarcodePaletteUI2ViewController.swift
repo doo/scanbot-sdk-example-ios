@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Palette")
 import ScanbotSDK
 
 class BarcodePaletteUI2ViewController: UIViewController {
@@ -76,3 +77,4 @@ class BarcodePaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

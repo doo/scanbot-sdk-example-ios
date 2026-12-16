@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Configuring the viewfinder")
 import ScanbotSDK
 
 class BarcodeViewFinderUI2ViewController: UIViewController {
@@ -68,3 +69,4 @@ class BarcodeViewFinderUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Configuring the viewfinder")

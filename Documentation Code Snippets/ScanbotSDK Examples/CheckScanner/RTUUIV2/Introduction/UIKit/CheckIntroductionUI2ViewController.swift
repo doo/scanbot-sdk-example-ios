@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Introduction")
 import ScanbotSDK
 
 class CheckIntroductionUI2ViewController: UIViewController {
@@ -100,3 +101,4 @@ class CheckIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

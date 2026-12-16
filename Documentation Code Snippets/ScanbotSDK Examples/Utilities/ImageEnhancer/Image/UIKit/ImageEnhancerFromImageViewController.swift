@@ -6,6 +6,8 @@
 //
 
 import UIKit
+// @Tag("Document Straightening on an Image")
+// @Tag("Image Enhancement on an Image")
 import ScanbotSDK
 
 class ImageEnhancerFromImageViewController: UIViewController,
@@ -73,3 +75,5 @@ class ImageEnhancerFromImageViewController: UIViewController,
         }
     }
 }
+// @EndTag("Image Enhancement on an Image")
+// @EndTag("Document Straightening on an Image")

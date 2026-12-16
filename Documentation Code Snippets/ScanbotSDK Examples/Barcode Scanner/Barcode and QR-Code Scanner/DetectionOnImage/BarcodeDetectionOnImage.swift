@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Scanning from image")
 import ScanbotSDK
 
 func detectBarcodesOnImage() {
@@ -46,3 +47,4 @@ func detectBarcodesOnImage() {
         print("Error detecting barcode: \(error.localizedDescription)")
     }
 }
+// @EndTag("Scanning from image")

@@ -6,6 +6,8 @@
 //
 
 import UIKit
+// @Tag("Document Straightening in Scanned Page")
+// @Tag("Image Enhancement in Scanned Page")
 import ScanbotSDK
 
 class ImageEnhancerFromScannedPageViewController: UIViewController {
@@ -65,3 +67,5 @@ class ImageEnhancerFromScannedPageViewController: UIViewController {
         }
     }
 }
+// @EndTag("Image Enhancement in Scanned Page")
+// @EndTag("Document Straightening in Scanned Page")

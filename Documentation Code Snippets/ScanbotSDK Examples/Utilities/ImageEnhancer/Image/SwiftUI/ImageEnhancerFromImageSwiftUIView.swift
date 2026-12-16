@@ -4,6 +4,8 @@
 //
 
 import SwiftUI
+// @Tag("Document Straightening on an Image")
+// @Tag("Image Enhancement on an Image")
 import ScanbotSDK
 
 struct ImageEnhancerFromImageSwiftUIView: View {
@@ -61,3 +63,5 @@ struct ImageEnhancerFromImageSwiftUIView: View {
 #Preview {
     ImageEnhancerFromImageSwiftUIView()
 }
+// @EndTag("Image Enhancement on an Image")
+// @EndTag("Document Straightening on an Image")

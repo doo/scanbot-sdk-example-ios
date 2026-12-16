@@ -49,6 +49,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         }
     }
     
+    // @Tag("Creating the Document Cleanup Canvas")
     func showCleanupCanvas(with pickedImage: UIImage) throws {
         
         // Create an image ref from UIImage.
@@ -91,6 +92,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         layOutSubviews(canvasView: canvasController.view)
         observeViewModel(viewModel)
     }
+    // @EndTag("Creating the Document Cleanup Canvas")
     
     private func setUpControls() {
         
@@ -148,6 +150,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         ])
     }
     
+    // @Tag("Document Cleanup Custom UI View")
     private func observeViewModel(_ viewModel: SBSDKDocumentCleanupCanvasViewModel) {
         
         // `isProcessing` is `true` while a cleanup operation is running.
@@ -205,4 +208,5 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         let cleanedImageRef = viewModel.currentImageRefSnapshot()
         let cleanedImage = try? cleanedImageRef.toUIImage()
     }
+    // @EndTag("Document Cleanup Custom UI View")
 }

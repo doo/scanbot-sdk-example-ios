@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Action bar")
 import ScanbotSDK
 
 class VINActionBarUI2ViewController: UIViewController {
@@ -75,3 +76,4 @@ class VINActionBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Action bar")

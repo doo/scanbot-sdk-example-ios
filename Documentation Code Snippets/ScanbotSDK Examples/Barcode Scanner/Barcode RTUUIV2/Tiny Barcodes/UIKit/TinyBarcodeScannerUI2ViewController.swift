@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Scanning Tiny Barcodes")
 import ScanbotSDK
 
 class TinyBarcodeScannerUI2ViewController: UIViewController {
@@ -51,3 +52,4 @@ class TinyBarcodeScannerUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning Tiny Barcodes")

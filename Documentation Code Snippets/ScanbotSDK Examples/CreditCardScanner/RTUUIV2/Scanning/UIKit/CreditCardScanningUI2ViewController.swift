@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Scanning")
 import ScanbotSDK
 
 class CreditCardScanningUI2ViewController: UIViewController {
@@ -101,3 +102,4 @@ class CreditCardScanningUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning")

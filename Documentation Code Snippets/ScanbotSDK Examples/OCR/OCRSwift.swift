@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("OCR Example")
 import ScanbotSDK
 
 class OCRSwiftViewController {
@@ -48,3 +49,4 @@ class OCRSwiftViewController {
         }
     }
 }
+// @EndTag("OCR Example")

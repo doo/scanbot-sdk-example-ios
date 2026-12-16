@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Palette")
 import ScanbotSDK
 
 class CreditCardPaletteUI2ViewController: UIViewController {
@@ -74,3 +75,4 @@ class CreditCardPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

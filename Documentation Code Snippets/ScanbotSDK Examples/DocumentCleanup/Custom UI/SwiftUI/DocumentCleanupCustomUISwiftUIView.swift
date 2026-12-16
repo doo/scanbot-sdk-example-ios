@@ -14,6 +14,7 @@ struct DocumentCleanupCustomUISwiftUIView: View {
     // The message of the last error, if any.
     @State private var errorMessage: String?
     
+    // @Tag("Creating the Document Cleanup Canvas")
     var body: some View {
         
         if let viewModel {
@@ -59,8 +60,10 @@ struct DocumentCleanupCustomUISwiftUIView: View {
             errorMessage = error.localizedDescription
         }
     }
+    // @EndTag("Creating the Document Cleanup Canvas")
 }
 
+// @Tag("Document Cleanup Custom UI View")
 struct DocumentCleanupCustomUICanvasView: View {
     
     // The view model driving the canvas. It publishes the current image, the processing state
@@ -126,6 +129,7 @@ struct DocumentCleanupCustomUICanvasView: View {
         }
     }
 }
+// @EndTag("Document Cleanup Custom UI View")
 
 #Preview {
     DocumentCleanupCustomUISwiftUIView()

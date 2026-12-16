@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Introduction")
 import ScanbotSDK
 
 class CreditCardIntroductionUI2ViewController: UIViewController {
@@ -86,3 +87,4 @@ class CreditCardIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Review Screen")
 import ScanbotSDK
 
 class DocumentReviewScreenUI2ViewController: UIViewController {
@@ -119,3 +120,4 @@ class DocumentReviewScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Review Screen")

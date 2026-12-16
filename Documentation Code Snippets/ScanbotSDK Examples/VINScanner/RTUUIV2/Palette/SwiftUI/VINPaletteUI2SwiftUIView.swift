@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Palette")
 import ScanbotSDK
 
 struct VINPaletteUI2SwiftUIView: View {
@@ -88,3 +89,4 @@ struct VINPaletteUI2SwiftUIView: View {
 #Preview {
     VINPaletteUI2SwiftUIView()
 }
+// @EndTag("Palette")

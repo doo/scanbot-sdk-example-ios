@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Barcode batch scanner")
 import ScanbotSDK
 
 // This is a simple, empty view controller which acts as a container and delegate for the `SBSDKBarcodeScannerViewController`.
@@ -88,3 +89,4 @@ extension BarcodesBatchViewController: SBSDKBarcodeScannerViewControllerDelegate
         print("Error scanning barcode: \(error.localizedDescription)")
     }
 }
+// @EndTag("Barcode batch scanner")

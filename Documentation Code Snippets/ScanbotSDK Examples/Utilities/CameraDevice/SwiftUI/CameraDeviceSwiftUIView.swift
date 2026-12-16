@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Camera Device Example")
 import ScanbotSDK
 
 struct CameraDeviceSwiftUIView: View {
@@ -76,3 +77,4 @@ private struct CameraDeviceScannerView: UIViewControllerRepresentable {
 #Preview {
     CameraDeviceSwiftUIView()
 }
+// @EndTag("Camera Device Example")

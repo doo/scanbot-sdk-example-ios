@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Scanning Screen")
 import ScanbotSDK
 
 class DocumentScanningScreenUI2ViewController: UIViewController {
@@ -148,3 +149,4 @@ class DocumentScanningScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning Screen")

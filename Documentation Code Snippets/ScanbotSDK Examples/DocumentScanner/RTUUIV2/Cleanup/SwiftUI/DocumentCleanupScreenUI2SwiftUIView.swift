@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Document Cleanup Screen")
 import ScanbotSDK
 
 struct DocumentCleanupScreenUI2SwiftUIView: View {
@@ -133,3 +134,4 @@ struct DocumentCleanupScreenUI2SwiftUIView: View {
 #Preview {
     DocumentCleanupScreenUI2SwiftUIView()
 }
+// @EndTag("Document Cleanup Screen")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom Scanner")
 import ScanbotSDK
 
 class DocumentScannerViewController: UIViewController {
@@ -43,3 +44,4 @@ extension DocumentScannerViewController: SBSDKDocumentScannerViewControllerDeleg
         print("Error scanning document: \(error.localizedDescription)")
     }
 }
+// @EndTag("Custom Scanner")

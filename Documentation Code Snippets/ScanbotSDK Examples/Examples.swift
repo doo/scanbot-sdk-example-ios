@@ -35,6 +35,8 @@ enum ExampleCategory: String, CaseIterable {
                     ExampleHostingViewController<BarcodeClassicUIGeneralConfigurationSwiftUIView>.self,
                     SoundControllerViewController.self,
                     ExampleHostingViewController<SoundControllerSwiftUIView>.self,
+                    AccessibilityAnnouncerViewController.self,
+                    ExampleHostingViewController<AccessibilityAnnouncerSwiftUIView>.self,
                     ImageStoringViewController.self,
                     ExampleHostingViewController<ImageStoringSwiftUIView>.self,
                     DocumentQualityAnalyzerScannedPageViewController.self,
@@ -323,6 +325,7 @@ class ExampleHostingViewController<V: ExampleSwiftUIView>: UIViewController {
     }
 }
 
+extension AccessibilityAnnouncerSwiftUIView: ExampleSwiftUIView {}
 extension AROverlayBarcodeScannerUI2SwiftUIView: ExampleSwiftUIView {}
 extension ActionBarConfigurationUI2SwiftUIView: ExampleSwiftUIView {}
 extension BarcodeClassicUIGeneralConfigurationSwiftUIView: ExampleSwiftUIView {}

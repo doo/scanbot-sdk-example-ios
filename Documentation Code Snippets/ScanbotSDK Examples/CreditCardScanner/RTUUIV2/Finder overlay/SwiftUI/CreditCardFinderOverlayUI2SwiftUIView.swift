@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 struct CreditCardFinderOverlayUI2SwiftUIView: View {
@@ -78,3 +79,4 @@ struct CreditCardFinderOverlayUI2SwiftUIView: View {
 #Preview {
     CreditCardFinderOverlayUI2SwiftUIView()
 }
+// @EndTag("Finder overlay")

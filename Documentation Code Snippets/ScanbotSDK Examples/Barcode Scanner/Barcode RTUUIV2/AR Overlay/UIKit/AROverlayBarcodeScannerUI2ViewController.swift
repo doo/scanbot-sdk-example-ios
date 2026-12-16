@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("AR Overlay")
 import ScanbotSDK
 
 class AROverlayBarcodeScannerUI2ViewController: UIViewController {
@@ -64,3 +65,4 @@ class AROverlayBarcodeScannerUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("AR Overlay")

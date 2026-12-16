@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Localization")
 import ScanbotSDK
 
 class DocumentLocalizationUI2ViewController: UIViewController {
@@ -83,4 +84,5 @@ class DocumentLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")
 

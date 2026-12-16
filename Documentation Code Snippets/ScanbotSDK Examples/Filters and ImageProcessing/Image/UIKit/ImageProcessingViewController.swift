@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Processing an image")
 import ScanbotSDK
 
 class ImageProcessingViewController: UIViewController,
@@ -62,3 +63,4 @@ class ImageProcessingViewController: UIViewController,
         }
     }
 }
+// @EndTag("Processing an image")

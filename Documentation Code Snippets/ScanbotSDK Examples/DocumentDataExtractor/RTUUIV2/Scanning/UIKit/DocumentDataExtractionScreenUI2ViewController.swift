@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Scanning")
 import ScanbotSDK
 
 class DocumentDataExtractionScreenUI2ViewController: UIViewController {
@@ -135,3 +136,4 @@ class DocumentDataExtractionScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning")

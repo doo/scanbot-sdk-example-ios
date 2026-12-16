@@ -1,3 +1,4 @@
+// @Tag("Custom UI Example")
 import SwiftUI
 import ScanbotSDK
 
@@ -53,6 +54,7 @@ struct CheckScannerSwiftUIScannerView: View {
         }
     }
 }
+// @EndTag("Custom UI Example")
 
 #Preview {
     CheckScannerSwiftUIScannerView()

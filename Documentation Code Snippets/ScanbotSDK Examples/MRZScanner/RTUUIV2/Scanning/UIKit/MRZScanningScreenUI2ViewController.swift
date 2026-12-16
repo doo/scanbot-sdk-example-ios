@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Scanning")
 import ScanbotSDK
 
 class MRZScanningUI2ViewController: UIViewController {
@@ -80,3 +81,4 @@ class MRZScanningUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning")

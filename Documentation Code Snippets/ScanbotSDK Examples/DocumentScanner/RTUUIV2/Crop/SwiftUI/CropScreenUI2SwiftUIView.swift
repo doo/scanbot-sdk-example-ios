@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Crop Screen")
 import ScanbotSDK
 
 struct CropScreenUI2SwiftUIView: View {
@@ -73,3 +74,4 @@ struct CropScreenUI2SwiftUIView: View {
 #Preview {
     CropScreenUI2SwiftUIView()
 }
+// @EndTag("Crop Screen")

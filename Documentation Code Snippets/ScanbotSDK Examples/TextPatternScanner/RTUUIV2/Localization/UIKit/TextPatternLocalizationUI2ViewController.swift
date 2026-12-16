@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Localization")
 import ScanbotSDK
 
 class TextPatternLocalizationUI2ViewController: UIViewController {
@@ -59,3 +60,4 @@ class TextPatternLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

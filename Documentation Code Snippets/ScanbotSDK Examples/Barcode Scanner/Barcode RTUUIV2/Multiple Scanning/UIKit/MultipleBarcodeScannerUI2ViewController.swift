@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Multiple scan")
 import ScanbotSDK
 
 class MultipleBarcodeScannerUI2ViewController: UIViewController {
@@ -73,3 +74,4 @@ class MultipleBarcodeScannerUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Multiple scan")

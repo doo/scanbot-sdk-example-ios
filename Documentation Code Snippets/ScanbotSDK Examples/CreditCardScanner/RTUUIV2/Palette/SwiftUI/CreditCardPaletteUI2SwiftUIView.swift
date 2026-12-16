@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Palette")
 import ScanbotSDK
 
 struct CreditCardPaletteUI2SwiftUIView: View {
@@ -86,3 +87,4 @@ struct CreditCardPaletteUI2SwiftUIView: View {
 #Preview {
     CreditCardPaletteUI2SwiftUIView()
 }
+// @EndTag("Palette")

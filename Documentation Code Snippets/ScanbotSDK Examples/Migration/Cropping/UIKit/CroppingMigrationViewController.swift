@@ -18,6 +18,7 @@ class CroppingMigrationViewController: UIViewController {
         super.viewDidLoad()
     }
 
+    // @Tag("Cropping migration example")
     @IBAction func openScannerTapped(_ sender: Any) {
         openCroppingRtuV2()
     }
@@ -50,7 +51,9 @@ class CroppingMigrationViewController: UIViewController {
         hostingController.modalPresentationStyle = .fullScreen
         present(hostingController, animated: true)
     }
+    // @EndTag("Cropping migration example")
     
+    // @Tag("Cropping configuration migration example")
     func configExampleCroppingRtuV2() {
         let configuration = SBSDKUI2CroppingStandaloneConfiguration(documentUuid: "<documentUuid>",
                                                           pageUuid: "<pageUuid>")
@@ -68,4 +71,5 @@ class CroppingMigrationViewController: UIViewController {
         hostingController.modalPresentationStyle = .fullScreen
         present(hostingController, animated: true)
     }
+    // @EndTag("Cropping configuration migration example")
 }

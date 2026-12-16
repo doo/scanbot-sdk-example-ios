@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Introduction")
 import ScanbotSDK
 
 class TextPatternIntroductionUI2ViewController: UIViewController {
@@ -90,3 +91,4 @@ class TextPatternIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

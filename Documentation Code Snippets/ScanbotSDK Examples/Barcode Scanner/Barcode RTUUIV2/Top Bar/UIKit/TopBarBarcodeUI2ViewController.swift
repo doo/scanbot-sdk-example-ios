@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Top bar")
 import ScanbotSDK
 
 class TopBarBarcodeUI2ViewController: UIViewController {
@@ -64,3 +65,4 @@ class TopBarBarcodeUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

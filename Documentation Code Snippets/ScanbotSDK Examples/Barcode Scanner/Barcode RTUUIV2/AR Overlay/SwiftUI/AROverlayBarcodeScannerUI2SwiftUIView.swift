@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("AR Overlay")
 import ScanbotSDK
 
 struct AROverlayBarcodeScannerUI2SwiftUIView: View {
@@ -85,3 +86,4 @@ struct AROverlayBarcodeScannerUI2SwiftUIView: View {
 #Preview {
     AROverlayBarcodeScannerUI2SwiftUIView()
 }
+// @EndTag("AR Overlay")

@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Localization")
 import ScanbotSDK
 
 struct BarcodeLocalizationUI2SwiftUIView: View {
@@ -79,3 +80,4 @@ struct BarcodeLocalizationUI2SwiftUIView: View {
 #Preview {
     BarcodeLocalizationUI2SwiftUIView()
 }
+// @EndTag("Localization")

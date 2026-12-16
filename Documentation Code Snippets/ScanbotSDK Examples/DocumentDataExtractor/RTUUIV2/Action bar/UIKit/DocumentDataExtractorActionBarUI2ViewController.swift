@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Action bar")
 import ScanbotSDK
 
 class DocumentDataExtractorActionBarUI2ViewController: UIViewController {
@@ -118,3 +119,4 @@ class DocumentDataExtractorActionBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Action bar")

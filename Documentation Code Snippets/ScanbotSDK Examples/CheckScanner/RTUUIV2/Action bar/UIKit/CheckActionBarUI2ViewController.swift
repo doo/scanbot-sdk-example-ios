@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Action bar")
 import ScanbotSDK
 
 class CheckActionBarUI2ViewController: UIViewController {
@@ -96,3 +97,4 @@ class CheckActionBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Action bar")

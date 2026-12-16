@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Using Cropping UI")
 import ScanbotSDK
 
 class ScanOnImageCroppingUIViewController: UIViewController,
@@ -82,3 +83,4 @@ class ScanOnImageCroppingUIViewController: UIViewController,
         }
     }
 }
+// @EndTag("Using Cropping UI")

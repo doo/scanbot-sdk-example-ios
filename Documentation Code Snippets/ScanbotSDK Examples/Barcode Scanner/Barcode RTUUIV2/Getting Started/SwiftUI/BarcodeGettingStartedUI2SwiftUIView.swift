@@ -13,6 +13,8 @@ struct BarcodeGettingStartedUI2SwiftUIView: View {
     @State private var scannerResult: SBSDKUI2BarcodeScannerUIResult?
     @State private var errorMessage: String?
     
+    // @Tag("Launching the scanner")
+    // @Tag("Present Barcode Scanner")
     var body: some View {
         
         if let configuration {
@@ -61,6 +63,8 @@ struct BarcodeGettingStartedUI2SwiftUIView: View {
         
         self.configuration = configuration
     }
+    // @EndTag("Present Barcode Scanner")
+    // @EndTag("Launching the scanner")
     
     func launchRTUUIv2Scanner(json: String) {
         do {
@@ -94,6 +98,7 @@ struct BarcodeGettingStartedUI2SwiftUIView: View {
         self.configuration = configuration
     }
     
+    // @Tag("Handling the result")
     func handle(result: SBSDKUI2BarcodeScannerUIResult) {
         
         // Process result
@@ -134,6 +139,7 @@ struct BarcodeGettingStartedUI2SwiftUIView: View {
             }
         })
     }
+    // @EndTag("Handling the result")
 }
 
 #Preview {

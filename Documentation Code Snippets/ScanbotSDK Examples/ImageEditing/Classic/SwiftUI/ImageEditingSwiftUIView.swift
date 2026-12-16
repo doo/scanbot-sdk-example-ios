@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Custom Cropping UI")
 import ScanbotSDK
 
 struct ImageEditingSwiftUIView: View {
@@ -108,3 +109,4 @@ struct ImageEditingSwiftUIView: View {
 #Preview {
     ImageEditingSwiftUIView()
 }
+// @EndTag("Custom Cropping UI")

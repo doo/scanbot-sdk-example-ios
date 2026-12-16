@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Introduction")
 import ScanbotSDK
 
 class DocumentDataExtractorIntroductionUI2ViewController: UIViewController {
@@ -122,3 +123,4 @@ class DocumentDataExtractorIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

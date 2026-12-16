@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 struct MRZFinderOverlayUI2SwiftUIView: View {
@@ -104,3 +105,4 @@ struct MRZFinderOverlayUI2SwiftUIView: View {
 #Preview {
     MRZFinderOverlayUI2SwiftUIView()
 }
+// @EndTag("Finder overlay")

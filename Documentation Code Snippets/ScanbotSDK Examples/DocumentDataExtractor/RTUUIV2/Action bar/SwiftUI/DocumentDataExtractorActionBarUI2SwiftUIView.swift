@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Action bar")
 import ScanbotSDK
 
 struct DocumentDataExtractorActionBarUI2SwiftUIView: View {
@@ -130,3 +131,4 @@ struct DocumentDataExtractorActionBarUI2SwiftUIView: View {
 #Preview {
     DocumentDataExtractorActionBarUI2SwiftUIView()
 }
+// @EndTag("Action bar")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Camera Device Example")
 import ScanbotSDK
 
 class CameraDeviceViewController: UIViewController {
@@ -46,3 +47,4 @@ class CameraDeviceViewController: UIViewController {
         scanner?.viewModel.camera.device = device
     }
 }
+// @EndTag("Camera Device Example")

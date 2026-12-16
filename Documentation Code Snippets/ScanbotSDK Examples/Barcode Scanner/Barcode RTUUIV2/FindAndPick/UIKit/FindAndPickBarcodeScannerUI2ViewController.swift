@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Find and pick")
 import ScanbotSDK
 
 class FindAndPickBarcodeScannerUI2ViewController: UIViewController {
@@ -75,3 +76,4 @@ class FindAndPickBarcodeScannerUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Find and pick")

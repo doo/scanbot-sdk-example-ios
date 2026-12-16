@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Sheet mode")
 import ScanbotSDK
 
 class BarcodesSheetModeUI2ViewController: UIViewController {
@@ -67,3 +68,4 @@ class BarcodesSheetModeUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Sheet mode")

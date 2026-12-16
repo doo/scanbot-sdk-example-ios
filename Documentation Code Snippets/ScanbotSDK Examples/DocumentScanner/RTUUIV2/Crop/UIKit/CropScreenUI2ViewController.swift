@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Crop Screen")
 import ScanbotSDK
 
 class CropScreenUI2ViewController: UIViewController {
@@ -46,3 +47,4 @@ class CropScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Crop Screen")

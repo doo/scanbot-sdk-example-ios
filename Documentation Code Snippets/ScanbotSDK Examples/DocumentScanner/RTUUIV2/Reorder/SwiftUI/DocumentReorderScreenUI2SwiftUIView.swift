@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Reorder")
 import ScanbotSDK
 
 struct DocumentReorderScreenUI2SwiftUIView: View {
@@ -115,3 +116,4 @@ struct DocumentReorderScreenUI2SwiftUIView: View {
 #Preview {
     DocumentReorderScreenUI2SwiftUIView()
 }
+// @EndTag("Reorder")

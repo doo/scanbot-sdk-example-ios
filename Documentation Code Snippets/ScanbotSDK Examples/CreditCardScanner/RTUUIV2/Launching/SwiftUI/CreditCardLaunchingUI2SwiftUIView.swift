@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 struct CreditCardLaunchingUI2SwiftUIView: View {
@@ -64,3 +65,4 @@ struct CreditCardLaunchingUI2SwiftUIView: View {
 #Preview {
     CreditCardLaunchingUI2SwiftUIView()
 }
+// @EndTag("Launching the scanner")

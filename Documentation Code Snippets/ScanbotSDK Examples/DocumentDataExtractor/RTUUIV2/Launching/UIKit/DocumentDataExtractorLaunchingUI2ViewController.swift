@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 class DocumentDataExtractorLaunchingUI2ViewController: UIViewController {
@@ -90,3 +91,4 @@ class DocumentDataExtractorLaunchingUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Launching the scanner")

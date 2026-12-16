@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Processing Scanned Page")
 import ScanbotSDK
 
 class ScannedPageProcessingViewController: UIViewController {
@@ -46,3 +47,4 @@ class ScannedPageProcessingViewController: UIViewController {
         try page.apply(rotation: .clockwise90, polygon: SBSDKPolygon(), filters: [filter1, filter2])
     }
 }
+// @EndTag("Processing Scanned Page")

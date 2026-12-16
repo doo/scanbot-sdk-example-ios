@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("User guidance")
 import ScanbotSDK
 
 class TextPatternUserGuidanceUI2ViewController: UIViewController {
@@ -75,3 +76,4 @@ class TextPatternUserGuidanceUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("User guidance")

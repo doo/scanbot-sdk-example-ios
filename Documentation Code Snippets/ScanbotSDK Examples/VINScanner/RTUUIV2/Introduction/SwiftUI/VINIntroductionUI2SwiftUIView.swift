@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Introduction")
 import ScanbotSDK
 
 struct VINIntroductionUI2SwiftUIView: View {
@@ -99,3 +100,4 @@ struct VINIntroductionUI2SwiftUIView: View {
 #Preview {
     VINIntroductionUI2SwiftUIView()
 }
+// @EndTag("Introduction")

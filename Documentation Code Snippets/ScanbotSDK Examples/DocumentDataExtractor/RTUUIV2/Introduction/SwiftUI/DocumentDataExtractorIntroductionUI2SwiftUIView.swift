@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Introduction")
 import ScanbotSDK
 
 struct DocumentDataExtractorIntroductionUI2SwiftUIView: View {
@@ -134,3 +135,4 @@ struct DocumentDataExtractorIntroductionUI2SwiftUIView: View {
 #Preview {
     DocumentDataExtractorIntroductionUI2SwiftUIView()
 }
+// @EndTag("Introduction")

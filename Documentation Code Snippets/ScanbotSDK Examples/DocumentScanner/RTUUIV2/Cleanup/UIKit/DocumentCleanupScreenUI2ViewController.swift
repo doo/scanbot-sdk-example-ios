@@ -4,6 +4,7 @@
 //
 
 import Foundation
+// @Tag("Document Cleanup Screen")
 import ScanbotSDK
 
 class DocumentCleanupScreenUI2ViewController: UIViewController {
@@ -108,3 +109,4 @@ class DocumentCleanupScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Document Cleanup Screen")

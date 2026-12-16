@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Action bar")
 import ScanbotSDK
 
 class CreditCardActionBarUI2ViewController: UIViewController {
@@ -80,3 +81,4 @@ class CreditCardActionBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Action bar")

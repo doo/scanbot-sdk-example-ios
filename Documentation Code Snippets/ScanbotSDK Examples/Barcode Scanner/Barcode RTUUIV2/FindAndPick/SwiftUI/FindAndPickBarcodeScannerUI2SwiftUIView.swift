@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Find and pick")
 import ScanbotSDK
 
 struct FindAndPickBarcodeScannerUI2SwiftUIView: View {
@@ -96,3 +97,4 @@ struct FindAndPickBarcodeScannerUI2SwiftUIView: View {
 #Preview {
     FindAndPickBarcodeScannerUI2SwiftUIView()
 }
+// @EndTag("Find and pick")

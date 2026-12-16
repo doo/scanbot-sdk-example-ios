@@ -8,6 +8,7 @@
 import Foundation
 import ScanbotSDK
 
+// @Tag("Creating a PDF from an SBSDKScannedDocument")
 func createPDF(from scannedDocument: SBSDKScannedDocument) {
     
     // Create the PDF attributes.
@@ -33,7 +34,9 @@ func createPDF(from scannedDocument: SBSDKScannedDocument) {
         SBSDKLog.logError("Failed to render PDF: \(error.localizedDescription)")
     }
 }
+// @EndTag("Creating a PDF from an SBSDKScannedDocument")
 
+// @Tag("Creating a PDF from an image")
 func createPDF(from image: UIImage) {
     
     // Specify the file URL where the PDF will be saved to.
@@ -91,3 +94,4 @@ func createPDF(from image: UIImage) {
         SBSDKLog.logError("Failed to generate PDF: \(error.localizedDescription).")
     }
 }
+// @EndTag("Creating a PDF from an image")

@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Action bar")
 import ScanbotSDK
 
 struct CreditCardActionBarUI2SwiftUIView: View {
@@ -92,3 +93,4 @@ struct CreditCardActionBarUI2SwiftUIView: View {
 #Preview {
     CreditCardActionBarUI2SwiftUIView()
 }
+// @EndTag("Action bar")
