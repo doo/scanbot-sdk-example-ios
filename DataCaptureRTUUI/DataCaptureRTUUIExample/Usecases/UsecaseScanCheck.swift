@@ -46,6 +46,10 @@ extension SBSDKCheckMagneticInkStripScanningStatus {
             return "ErrorNothingFound"
         case .incompleteValidation:
             return "Incomplete"
+        case .successButLowConfidenceResult:
+            return "SuccessButLowConfidence"
+        case .scanningInProgress:
+            return "ScanningInProgress"
         @unknown default:
             return "\(self.rawValue)"
         }

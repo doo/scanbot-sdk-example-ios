@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class MRZTopBarUI2ViewController: UIViewController {
@@ -65,3 +66,4 @@ class MRZTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

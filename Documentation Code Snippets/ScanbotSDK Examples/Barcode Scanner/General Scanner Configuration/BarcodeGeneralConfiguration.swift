@@ -12,6 +12,7 @@ class BarcodeGeneralConfiguration {
     
     func configIndividualSymbology() {
         
+        // @Tag("Filtering for individual barcode symbologies")
         // The barcode formats to be scanned.
         let formatsToDetect = [SBSDKBarcodeFormat.qrCode, SBSDKBarcodeFormat.aztec, SBSDKBarcodeFormat.code11]
         
@@ -20,10 +21,12 @@ class BarcodeGeneralConfiguration {
         
         // Create an instance of `SBSDKBarcodeScannerConfiguration`.
         let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
+        // @EndTag("Filtering for individual barcode symbologies")
     }
     
     func configIndividualSymbologyAdvance() {
         
+        // @Tag("Filtering for individual barcode symbologies with custom configuration")
         // Create qrCode format configuration.
         let qrCodeFormatConfiguration = SBSDKBarcodeFormatQRCodeConfiguration(
             regexFilter: "",
@@ -53,10 +56,12 @@ class BarcodeGeneralConfiguration {
         
         // Create an instance of `SBSDKBarcodeScannerConfiguration`.
         let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: detectionFormatConfigurations)
+        // @EndTag("Filtering for individual barcode symbologies with custom configuration")
     }
     
     func configGroupedSymbology() {
         
+        // @Tag("Filtering for groups of barcode symbologies")
         // The barcode formats to be scanned.
         
         // Common
@@ -85,10 +90,12 @@ class BarcodeGeneralConfiguration {
         
         // Create an instance of `SBSDKBarcodeScannerConfiguration`.
         let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
+        // @EndTag("Filtering for groups of barcode symbologies")
     }
     
     func configDocumentParsers() {
         
+        // @Tag("Configuring document parsers")
         // List of barcode document formats to extract.
         let documentFormats: [SBSDKBarcodeDocumentFormat] = [.gs1, .boardingPass, .swissQr]
         
@@ -105,8 +112,10 @@ class BarcodeGeneralConfiguration {
         catch {
             print("Error running barcode document parser: \(error.localizedDescription)")
         }
+        // @EndTag("Configuring document parsers")
     }
     
+    // @Tag("Regular expression filtering")
     func configRegularExpression() {
         
         // Configure the regex.
@@ -128,4 +137,5 @@ class BarcodeGeneralConfiguration {
         // Create an instance of `SBSDKBarcodeScannerConfiguration`.
         let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [commonConfiguration])
     }
+    // @EndTag("Regular expression filtering")
 }

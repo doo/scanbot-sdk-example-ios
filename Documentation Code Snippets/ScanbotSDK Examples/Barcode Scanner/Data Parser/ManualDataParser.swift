@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Manual Data Parsing")
 import ScanbotSDK
 
 func parseDataManually() {
@@ -44,3 +45,4 @@ func parseDataManually() {
         print("Error parsing document: \(error.localizedDescription)")
     }
 }
+// @EndTag("Manual Data Parsing")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 class DocumentDataExtractorFinderOverlayUI2ViewController: UIViewController {
@@ -100,3 +101,4 @@ class DocumentDataExtractorFinderOverlayUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Finder overlay")

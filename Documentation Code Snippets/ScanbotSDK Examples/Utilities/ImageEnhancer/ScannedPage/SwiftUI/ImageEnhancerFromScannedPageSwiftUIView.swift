@@ -4,6 +4,8 @@
 //
 
 import SwiftUI
+// @Tag("Document Straightening in Scanned Page")
+// @Tag("Image Enhancement in Scanned Page")
 import ScanbotSDK
 
 struct ImageEnhancerFromScannedPageSwiftUIView: View {
@@ -68,3 +70,5 @@ struct ImageEnhancerFromScannedPageSwiftUIView: View {
 #Preview {
     ImageEnhancerFromScannedPageSwiftUIView()
 }
+// @EndTag("Image Enhancement in Scanned Page")
+// @EndTag("Document Straightening in Scanned Page")

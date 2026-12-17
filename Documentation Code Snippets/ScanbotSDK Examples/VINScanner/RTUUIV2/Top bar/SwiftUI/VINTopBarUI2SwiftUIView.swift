@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Top bar")
 import ScanbotSDK
 
 struct VINTopBarUI2SwiftUIView: View {
@@ -79,3 +80,4 @@ struct VINTopBarUI2SwiftUIView: View {
 #Preview {
     VINTopBarUI2SwiftUIView()
 }
+// @EndTag("Top bar")

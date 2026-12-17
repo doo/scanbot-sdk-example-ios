@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 class CreditCardFinderOverlayUI2ViewController: UIViewController {
@@ -66,3 +67,4 @@ class CreditCardFinderOverlayUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Finder overlay")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class DocumentDataExtractorTopBarUI2ViewController: UIViewController {
@@ -103,3 +104,4 @@ class DocumentDataExtractorTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

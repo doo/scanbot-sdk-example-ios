@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Palette")
 import ScanbotSDK
 
 struct DocumentDataExtractorPaletteUI2SwiftUIView: View {
@@ -124,3 +125,4 @@ struct DocumentDataExtractorPaletteUI2SwiftUIView: View {
 #Preview {
     DocumentDataExtractorPaletteUI2SwiftUIView()
 }
+// @EndTag("Palette")

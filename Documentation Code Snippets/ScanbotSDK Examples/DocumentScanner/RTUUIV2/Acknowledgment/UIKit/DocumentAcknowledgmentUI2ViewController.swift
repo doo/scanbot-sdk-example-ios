@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Acknowledge Screen")
 import ScanbotSDK
 
 class DocumentAcknowledgmentUI2ViewController: UIViewController {
@@ -99,3 +100,4 @@ class DocumentAcknowledgmentUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Acknowledge Screen")

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("OCR Example")
 import ScanbotSDK
 
 class OCRSwiftViewController {
@@ -23,7 +24,13 @@ class OCRSwiftViewController {
         = SBSDKOCREngineConfiguration.tesseract(withLanguageString: "de+en")
         
         // Pass the configuration object to the initializer of the optical character recognizer engine manager.
-        let ocrEngineManager = try SBSDKOCREngineManager(configuration: configuration_ML /* or configuration_Legacy */)
+        let ocrEngineManager: SBSDKOCREngineManager
+        do {
+            ocrEngineManager = try SBSDKOCREngineManager(ocrConfiguration: configuration_ML /* or configuration_Legacy */)
+        } catch {
+            print("Failed to create OCR engine manager: \(error.localizedDescription)")
+            return
+        }
         
         // Run the recognizer.
         // The OCR engine manager has different methods that enable support of running recognizer on various data types.
@@ -42,4 +49,4 @@ class OCRSwiftViewController {
         }
     }
 }
-
+// @EndTag("OCR Example")

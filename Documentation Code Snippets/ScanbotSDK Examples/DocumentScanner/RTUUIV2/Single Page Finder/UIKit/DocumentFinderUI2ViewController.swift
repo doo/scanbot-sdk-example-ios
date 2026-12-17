@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Single Page With Finder Overlay")
 import ScanbotSDK
 
 class DocumentFinderUI2ViewController: UIViewController {
@@ -103,3 +104,4 @@ class DocumentFinderUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Single Page With Finder Overlay")

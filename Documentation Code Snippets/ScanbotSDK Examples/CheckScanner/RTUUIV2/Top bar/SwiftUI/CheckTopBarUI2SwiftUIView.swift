@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Top bar")
 import ScanbotSDK
 
 struct CheckTopBarUI2SwiftUIView: View {
@@ -100,3 +101,4 @@ struct CheckTopBarUI2SwiftUIView: View {
 #Preview {
     CheckTopBarUI2SwiftUIView()
 }
+// @EndTag("Top bar")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("PDF Metadata Processor Example")
 import ScanbotSDK
 
 class PDFAttributesViewController: UIViewController {
@@ -35,3 +36,4 @@ class PDFAttributesViewController: UIViewController {
         }
     }
 }
+// @EndTag("PDF Metadata Processor Example")

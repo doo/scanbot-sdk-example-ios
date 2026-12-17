@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Example for analyzing document image quality")
 import ScanbotSDK
 
 class DocumentQualityAnalyzerScannedPageViewController: UIViewController {
@@ -77,3 +78,4 @@ class DocumentQualityAnalyzerScannedPageViewController: UIViewController {
         }
     }
 }
+// @EndTag("Example for analyzing document image quality")

@@ -34,11 +34,7 @@ struct DocumentDataExtractorRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2DocumentDataExtractorView(configuration: configuration(), completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2DocumentDataExtractorView(configuration: configuration(), completion: handle)
     }
     
     private func configuration() -> SBSDKUI2DocumentDataExtractorScreenConfiguration {

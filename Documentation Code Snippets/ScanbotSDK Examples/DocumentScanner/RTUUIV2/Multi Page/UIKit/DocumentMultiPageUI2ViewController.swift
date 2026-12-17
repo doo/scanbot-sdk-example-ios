@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Multi Page")
 import ScanbotSDK
 
 class DocumentMultiPageUI2ViewController: UIViewController {
@@ -80,3 +81,4 @@ class DocumentMultiPageUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Multi Page")

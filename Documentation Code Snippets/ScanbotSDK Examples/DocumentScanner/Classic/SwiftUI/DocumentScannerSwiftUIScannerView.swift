@@ -6,16 +6,10 @@
 //
 
 import SwiftUI
+// @Tag("Custom Scanner")
 import ScanbotSDK
 
 struct DocumentScannerSwiftUIScannerView: View {
-
-    // The scanner view model backing the `SBSDKScannerView` below. It owns the camera session, the
-    // scanner configuration and the frame-engine state, and is the SwiftUI equivalent of the
-    // Classic UI `SBSDKDocumentScannerViewController`.
-    // `try!` is safe here for example purposes; a real app should surface the thrown
-    // `SBSDKError` (e.g. an invalid/missing license) instead of force-trying.
-    @State private var viewModel = try! SBSDKDocumentScannerViewModel()
 
     // The last scanned result, shown as a simple text overlay.
     @State private var resultText: String?
@@ -23,8 +17,26 @@ struct DocumentScannerSwiftUIScannerView: View {
     var body: some View {
         ZStack(alignment: .bottom) {
 
-            // Embed the `SBSDKDocumentScannerViewModel`-driven camera/detection UI.
-            SBSDKScannerView(model: viewModel)
+            // `SBSDKDocumentScannerView` creates and owns the scanner model. It is the SwiftUI equivalent of the
+            // Classic UI `SBSDKDocumentScannerViewController`.
+            SBSDKDocumentScannerView(
+                configuration: { model in
+                    model.configuration.straighteningParameters.straighteningMode = .straighten
+                },
+                // Receives the scanned document. This replaces `SBSDKDocumentScannerViewControllerDelegate`.
+                onScan: { documentImage, originalImage, result, autoSnapped in
+
+                    // Process the detected document.
+
+                    // Convert ImageRef to UIImage if needed.
+                    let documentUIImage = try? documentImage.toUIImage()
+                    resultText = "Auto-snapped: \(autoSnapped ? "Yes" : "No")"
+                },
+                onFailure: { error in
+                    // Handle the error.
+                    print("Error scanning document: \(error.localizedDescription)")
+                }
+            )
 
             if let resultText {
                 Text(resultText)
@@ -35,31 +47,10 @@ struct DocumentScannerSwiftUIScannerView: View {
                     .padding()
             }
         }
-        // Subscribe to the frame engine's result/failure events. This replaces
-        // `SBSDKDocumentScannerViewControllerDelegate`.
-        .onReceive(viewModel.frameEngine.events) { event in
-            switch event {
-            case .capturedResult(_, let payload):
-                if let payload {
-                    // Process the detected document.
-
-                    // Convert ImageRef to UIImage if needed.
-                    let documentUIImage = try? payload.documentImage.toUIImage()
-                    resultText = "Auto-snapped: \(payload.autoSnapped ? "Yes" : "No")"
-                }
-
-            case .everyFrame, .validResult:
-                // A per-frame sample without a completed snap; nothing to do here.
-                break
-
-            case .failure(let error):
-                // Handle the error.
-                print("Error scanning document: \(error.localizedDescription)")
-            }
-        }
     }
 }
 
 #Preview {
     DocumentScannerSwiftUIScannerView()
 }
+// @EndTag("Custom Scanner")

@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Reorder")
 import ScanbotSDK
 
 class DocumentReorderScreenUI2ViewController: UIViewController {
@@ -92,3 +93,4 @@ class DocumentReorderScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Reorder")

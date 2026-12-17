@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 class VINFinderOverlayUI2ViewController: UIViewController {
@@ -58,3 +59,4 @@ class VINFinderOverlayUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Finder overlay")

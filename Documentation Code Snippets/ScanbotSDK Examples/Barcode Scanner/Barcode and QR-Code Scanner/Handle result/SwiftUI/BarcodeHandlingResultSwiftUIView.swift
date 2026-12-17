@@ -4,29 +4,21 @@
 //
 
 import SwiftUI
+// @Tag("Handling the result")
 import ScanbotSDK
 
 struct BarcodeHandlingResultSwiftUIView: View {
     
-    @State private var model: SBSDKBarcodeScannerViewModel = {
-        return try! SBSDKBarcodeScannerViewModel(scannerConfiguration: .init())
-    }()
-    
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onReceive(model.frameEngine.events) { event in
-                switch event {
-                case .validResult(let snapshot, _):
-                    handle(codes: snapshot.barcodes)
-
-                case .everyFrame:
-                    break
-
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
+        SBSDKBarcodeScannerView(
+            onScan: { barcodes in
+                handle(codes: barcodes)
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error scanning barcode: \(error.localizedDescription)")
             }
+        )
     }
     
     func handle(codes: [SBSDKBarcodeItem]) {
@@ -74,3 +66,4 @@ struct BarcodeHandlingResultSwiftUIView: View {
 #Preview {
     BarcodeHandlingResultSwiftUIView()
 }
+// @EndTag("Handling the result")

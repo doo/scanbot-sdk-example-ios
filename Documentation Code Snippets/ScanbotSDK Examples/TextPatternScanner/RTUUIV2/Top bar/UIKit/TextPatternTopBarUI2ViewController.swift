@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class TextPatternTopBarUI2ViewController: UIViewController {
@@ -64,3 +65,4 @@ class TextPatternTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

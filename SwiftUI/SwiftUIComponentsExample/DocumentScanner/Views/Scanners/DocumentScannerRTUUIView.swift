@@ -33,11 +33,7 @@ struct DocumentScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2DocumentScannerView(configuration: configuration(), completion: handleResult)
-        } catch {
-            handleResult(scannedDocument: nil, error: error)
-        }
+        scanner = SBSDKUI2DocumentScannerView(configuration: configuration(), completion: handleResult)
     }
     
     private func configuration() -> SBSDKUI2DocumentScanningFlow {

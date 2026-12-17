@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Common Custom UI configurations example")
 import ScanbotSDK
 
 class ClassicUIScannerViewController: UIViewController {
@@ -103,4 +104,5 @@ extension ClassicUIScannerViewController: SBSDKDocumentScannerViewControllerDele
         print("Error scanning document: \(error.localizedDescription)")
     }
 }
+// @EndTag("Common Custom UI configurations example")
  

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class CreditCardTopBarUI2ViewController: UIViewController {
@@ -65,3 +66,4 @@ class CreditCardTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

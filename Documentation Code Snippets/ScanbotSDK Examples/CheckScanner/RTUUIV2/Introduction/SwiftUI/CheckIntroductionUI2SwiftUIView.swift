@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Introduction")
 import ScanbotSDK
 
 struct CheckIntroductionUI2SwiftUIView: View {
@@ -30,8 +31,8 @@ struct CheckIntroductionUI2SwiftUIView: View {
         // Or you can also use our default image.
         configuration.introScreen.image = .checkIntroDefaultImage()
 
-        // Configure the color of the handler on top.
-        configuration.introScreen.handlerColor = SBSDKUI2Color(colorString: "#EFEFEF")
+        // Configure the color of the handle at the top.
+        configuration.introScreen.handleColor = SBSDKUI2Color(colorString: "#EFEFEF")
 
         // Configure the color of the divider.
         configuration.introScreen.dividerColor = SBSDKUI2Color(colorString: "#EFEFEF")
@@ -119,3 +120,4 @@ struct CheckIntroductionUI2SwiftUIView: View {
 #Preview {
     CheckIntroductionUI2SwiftUIView()
 }
+// @EndTag("Introduction")

@@ -4,34 +4,33 @@
 //
 
 import SwiftUI
+// @Tag("Data Parsing")
 import ScanbotSDK
 
 struct BarcodeDataParserSwiftUIView: View {
 
-    @State private var model: SBSDKBarcodeScannerViewModel = {
-        
-        // The barcode document formats to be scanned.
-        let documentFormatsToDetect = [SBSDKBarcodeDocumentFormat.swissQr]
-        
-        // Get the supported barcode formats for the document formats set above.
-        let barcodeFormats = SBSDKBarcodeDocumentFormat.supportedBarcodeFormats(for: documentFormatsToDetect)
-        
-        // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`.
-        let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: barcodeFormats)
-        
-        // Create an instance of `SBSDKBarcodeScannerConfiguration`.
-        let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration],
-                                                             extractedDocumentFormats: documentFormatsToDetect)
-        
-        // Enable the barcode image extraction.
-        configuration.returnBarcodeImage = true
-        
-        return try! SBSDKBarcodeScannerViewModel(scannerConfiguration: configuration)
-    }()
-    
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onAppear {
+        SBSDKBarcodeScannerView(
+            configuration: { model in
+                
+                // The barcode document formats to be scanned.
+                let documentFormatsToDetect = [SBSDKBarcodeDocumentFormat.swissQr]
+                
+                // Get the supported barcode formats for the document formats set above.
+                let barcodeFormats = SBSDKBarcodeDocumentFormat.supportedBarcodeFormats(for: documentFormatsToDetect)
+                
+                // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`.
+                let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: barcodeFormats)
+                
+                // Create an instance of `SBSDKBarcodeScannerConfiguration`.
+                let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration],
+                                                                     extractedDocumentFormats: documentFormatsToDetect)
+                
+                // Enable the barcode image extraction.
+                configuration.returnBarcodeImage = true
+                
+                model.configuration.scannerConfiguration = configuration
+
                 // Enable the view finder.
                 model.configuration.viewFinder.isViewFinderEnabled = true
                 
@@ -46,24 +45,18 @@ struct BarcodeDataParserSwiftUIView: View {
                 model.configuration.viewFinder.backgroundColor = UIColor.red.withAlphaComponent(0.1)
                 model.configuration.viewFinder.lineWidth = 2
                 model.configuration.viewFinder.lineCornerRadius = 8
-                
 
                 // Set the detection rate.
                 model.configuration.userInterface.detectionRate = 5
+            },
+            onScan: { barcodes in
+                handle(codes: barcodes)
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error scanning barcode: \(error.localizedDescription)")
             }
-            .onReceive(model.frameEngine.events) { event in
-                switch event {
-                case .validResult(let snapshot, _):
-                    handle(codes: snapshot.barcodes)
-
-                case .everyFrame:
-                    break
-
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
-            }
+        )
     }
     
     func handle(codes: [SBSDKBarcodeItem]) {
@@ -90,3 +83,4 @@ struct BarcodeDataParserSwiftUIView: View {
 #Preview {
     BarcodeDataParserSwiftUIView()
 }
+// @EndTag("Data Parsing")

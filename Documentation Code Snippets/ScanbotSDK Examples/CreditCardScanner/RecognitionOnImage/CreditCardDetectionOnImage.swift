@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Scan from image example")
 import ScanbotSDK
 
 func scanCreditCardFromImage() {
@@ -37,3 +38,4 @@ func scanCreditCardFromImage() {
         print("Error scanning credit card: \(error.localizedDescription)")
     }
 }
+// @EndTag("Scan from image example")

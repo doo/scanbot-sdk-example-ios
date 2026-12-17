@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+// @Tag("SwiftUI Example")
 import ScanbotSDK
 
 struct TextPatternScannerSwiftUIView: View {
@@ -57,3 +58,4 @@ struct TextPatternScannerSwiftUIView: View {
 #Preview {
     TextPatternScannerSwiftUIView()
 }
+// @EndTag("SwiftUI Example")

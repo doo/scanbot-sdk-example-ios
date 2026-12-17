@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class TextPatternScannerViewController: UIViewController {
@@ -40,3 +41,4 @@ extension TextPatternScannerViewController: SBSDKTextPatternScannerViewControlle
         print("Error scanning text pattern: \(error.localizedDescription)")
     }
 }
+// @EndTag("Custom UI Example")

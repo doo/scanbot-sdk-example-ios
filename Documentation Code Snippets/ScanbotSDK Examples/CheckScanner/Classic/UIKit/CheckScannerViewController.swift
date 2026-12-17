@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class CheckScannerViewController: UIViewController {
@@ -70,3 +71,4 @@ extension CheckScannerViewController: SBSDKCheckScannerViewControllerDelegate {
         }
     }
 }
+// @EndTag("Custom UI Example")

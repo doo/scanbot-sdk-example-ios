@@ -36,6 +36,7 @@ class BarcodeRawResultHandlingViewController: UIViewController {
     }
     
     // Handle the resulting barcode item and its raw values.
+    // @Tag("Handling raw barcode values")
     func handle(barcode: SBSDKBarcodeItem) {
         
         // Retrieve raw text
@@ -77,4 +78,5 @@ class BarcodeRawResultHandlingViewController: UIViewController {
         print("isGS1CompositePart: \(barcode.isGS1CompositePart)")
         print("dataBarStackSize: \(barcode.dataBarStackSize)")
     }
+    // @EndTag("Handling raw barcode values")
 }

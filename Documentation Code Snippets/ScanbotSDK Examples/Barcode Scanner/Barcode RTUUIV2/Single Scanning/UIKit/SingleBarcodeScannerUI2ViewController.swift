@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Single scan")
 import ScanbotSDK
 
 class SingleBarcodeScannerUI2ViewController: UIViewController {
@@ -82,3 +83,4 @@ class SingleBarcodeScannerUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Single scan")

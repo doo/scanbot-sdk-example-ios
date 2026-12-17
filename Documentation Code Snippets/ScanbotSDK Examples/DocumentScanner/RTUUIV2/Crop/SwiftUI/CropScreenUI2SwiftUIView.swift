@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Crop Screen")
 import ScanbotSDK
 
 struct CropScreenUI2SwiftUIView: View {
@@ -14,6 +15,7 @@ struct CropScreenUI2SwiftUIView: View {
 
         // Retrieve the instance of the crop configuration from the main configuration object.
         let cropScreenConfiguration = configuration.screens.cropping
+        cropScreenConfiguration.accessibilityToolbar.visible = true
 
         // For example disable the rotation feature...
         cropScreenConfiguration.toolbar.rotateButton.visible = false
@@ -72,3 +74,4 @@ struct CropScreenUI2SwiftUIView: View {
 #Preview {
     CropScreenUI2SwiftUIView()
 }
+// @EndTag("Crop Screen")

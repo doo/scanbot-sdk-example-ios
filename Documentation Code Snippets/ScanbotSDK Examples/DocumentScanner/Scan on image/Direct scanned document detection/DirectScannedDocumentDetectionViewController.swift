@@ -10,6 +10,7 @@ import ScanbotSDK
 
 class DirectScannedDocumentDetectionViewController {
     
+    // @Tag("Document Detection on page")
     func detect(on scannedDocument: SBSDKScannedDocument) {
         
         // Iterate over the pages.
@@ -41,4 +42,5 @@ class DirectScannedDocumentDetectionViewController {
             }
         }
     }
+    // @EndTag("Document Detection on page")
 }

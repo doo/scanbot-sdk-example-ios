@@ -14,6 +14,7 @@ struct DocumentCleanupCustomUISwiftUIView: View {
     // The message of the last error, if any.
     @State private var errorMessage: String?
     
+    // @Tag("Creating the Document Cleanup Canvas")
     var body: some View {
         
         if let viewModel {
@@ -59,8 +60,10 @@ struct DocumentCleanupCustomUISwiftUIView: View {
             errorMessage = error.localizedDescription
         }
     }
+    // @EndTag("Creating the Document Cleanup Canvas")
 }
 
+// @Tag("Document Cleanup Custom UI View")
 struct DocumentCleanupCustomUICanvasView: View {
     
     // The view model driving the canvas. It publishes the current image, the processing state
@@ -123,20 +126,10 @@ struct DocumentCleanupCustomUICanvasView: View {
             viewModel.onFailure = { error in
                 errorMessage = "Cleanup error: \(error.localizedDescription)"
             }
-            
-            // Called when a cleanup run completed with reduced quality because the affected
-            // area exceeded the configured maximum resolution.
-            viewModel.onReducedQuality = {
-                errorMessage = "The area was cleaned up with reduced quality."
-            }
-            
-            // Called when a stroke is rejected because the masked area is too large to process.
-            viewModel.onAreaTooLarge = {
-                errorMessage = "The selected area is too large. Please select a smaller area."
-            }
         }
     }
 }
+// @EndTag("Document Cleanup Custom UI View")
 
 #Preview {
     DocumentCleanupCustomUISwiftUIView()

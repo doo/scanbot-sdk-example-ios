@@ -3,6 +3,8 @@
 //  ScanbotSDK Examples
 //
 
+// @Tag("Present Document Scanner")
+// @Tag("Launching The Scanner")
 import SwiftUI
 import ScanbotSDK
 
@@ -58,6 +60,8 @@ struct DocumentLaunchingUI2SwiftUIView: View {
         }
     }
 }
+// @EndTag("Launching The Scanner")
+// @EndTag("Present Document Scanner")
 
 #Preview {
     DocumentLaunchingUI2SwiftUIView()

@@ -29,11 +29,7 @@ struct VINScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2VINScannerView(configuration: SBSDKUI2VINScannerScreenConfiguration(), completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2VINScannerView(configuration: SBSDKUI2VINScannerScreenConfiguration(), completion: handle)
     }
     
     private func handle(result: SBSDKUI2VINScannerUIResult?, error: Error?) {

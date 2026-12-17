@@ -6,10 +6,13 @@
 //
 
 import UIKit
+// @Tag("Storing images using SBSDKIndexedImageStorage")
 import ScanbotSDK
 
 class ImageStoringViewController: UIViewController {
     
+    // @Tag("Image Storage Example")
+    // @Tag("Creating Indexed Image Storage Example")
     func createIndexedImageStorage() {
         
         // Initialize a folder URL within the application's documents folder to persist the images to.
@@ -41,7 +44,9 @@ class ImageStoringViewController: UIViewController {
             return
         }
     }
+    // @EndTag("Creating Indexed Image Storage Example")
     
+    // @Tag("Indexed Image Storage Operations Example")
     func basicOperationsOnIndexedImageStorage() {
         
         // Create a temporary indexed image storage. 
@@ -86,7 +91,10 @@ class ImageStoringViewController: UIViewController {
         // Remove all images explicitly from the storage. This is not necessary for temporary storages.
         imageStorage.removeAll()
     }
+    // @EndTag("Indexed Image Storage Operations Example")
+    // @EndTag("Image Storage Example")
     
+    // @Tag("Keyed Image Storage Operations Example")
     func basicOperationsOnKeyedImageStorage() {
         
         // Create a keyed image storage at the default location. 
@@ -117,4 +125,6 @@ class ImageStoringViewController: UIViewController {
         // Remove the images from the image storage for keys that match the prefix.
         imageStorage.removeImages(matchingPrefix: prefix)
     }
+    // @EndTag("Keyed Image Storage Operations Example")
 }
+// @EndTag("Storing images using SBSDKIndexedImageStorage")

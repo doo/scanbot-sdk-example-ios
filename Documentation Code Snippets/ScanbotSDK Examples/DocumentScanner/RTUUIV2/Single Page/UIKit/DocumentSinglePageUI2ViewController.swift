@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Single Page")
 import ScanbotSDK
 
 class DocumentSinglePageUI2ViewController: UIViewController {
@@ -86,3 +87,4 @@ class DocumentSinglePageUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Single Page")

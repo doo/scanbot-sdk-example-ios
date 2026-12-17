@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 struct VINFinderOverlayUI2SwiftUIView: View {
@@ -77,3 +78,4 @@ struct VINFinderOverlayUI2SwiftUIView: View {
 #Preview {
     VINFinderOverlayUI2SwiftUIView()
 }
+// @EndTag("Finder overlay")

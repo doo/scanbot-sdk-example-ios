@@ -34,6 +34,7 @@ class DocumentCleanupUI2ViewController: UIViewController,
         }
     }
     
+    // @Tag("Using Cleanup Screen")
     func presentCleanupScreen(with pickedImage: UIImage) throws {
         
         // Create an instance of a document.
@@ -100,4 +101,5 @@ class DocumentCleanupUI2ViewController: UIViewController,
             }
         }
     }
+    // @EndTag("Using Cleanup Screen")
 }

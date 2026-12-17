@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Introduction")
 import ScanbotSDK
 
 class DocumentIntroductionUI2ViewController: UIViewController {
@@ -110,3 +111,4 @@ class DocumentIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

@@ -100,6 +100,8 @@ struct DocumentScannerClassicView: View {
             self.error = ScannerError(error)
         case .everyFrame, .validResult:
             break
+        @unknown default:
+            break
         }
     }
     

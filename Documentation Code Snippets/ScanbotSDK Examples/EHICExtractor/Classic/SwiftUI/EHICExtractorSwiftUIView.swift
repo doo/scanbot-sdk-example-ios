@@ -8,55 +8,53 @@ import ScanbotSDK
 
 struct EHICExtractorSwiftUIView: View {
 
-    @State private var viewModel: SBSDKDocumentDataExtractorViewModel = {
-
-        // Create the default configuration.
-        let ehicConfiguration = SBSDKEuropeanHealthInsuranceCardConfiguration()
-
-        // Modify the configuration to your needs.
-
-        // Although optional, you can set the expected country if needed.
-        // If this is set, then the validation rules for the given country are used.
-        // If the expected country cannot be inferred or the inferred country doesn't match
-        // the given country, the result will be IncompleteValidation.
-        ehicConfiguration.expectedCountry = .germany
-        
-        let configuration = SBSDKDocumentDataExtractorConfiguration(
-            configurations: [ehicConfiguration]
-        )
-
-        return try! SBSDKDocumentDataExtractorViewModel(scannerConfiguration: configuration)
-    }()
-
     var body: some View {
-        SBSDKScannerView(model: viewModel)
-            .onReceive(viewModel.frameEngine.events) { event in
-                switch event {
-                case .validResult(let result, _):
-                    // Process the result.
+        SBSDKDocumentDataExtractorView(
+            configuration: { model in
 
-                    // Get the status.
-                    let status = result.status
+                // Create the default configuration.
+                let ehicConfiguration = SBSDKEuropeanHealthInsuranceCardConfiguration()
 
-                    // Get the detection result.
-                    let detectionResult = result.documentDetectionResult
+                // Modify the configuration to your needs.
 
-                    // Get the cropped image.
-                    let croppedImage = try? result.croppedImage?.toUIImage()
+                // Although optional, you can set the expected country if needed.
+                // If this is set, then the validation rules for the given country are used.
+                // If the expected country cannot be inferred or the inferred country doesn't match
+                // the given country, the result will be IncompleteValidation.
+                ehicConfiguration.expectedCountry = .germany
+                
+                let configuration = SBSDKDocumentDataExtractorConfiguration(
+                    configurations: [ehicConfiguration]
+                )
 
-                    // Access the document's fields directly by iterating over them.
-                    if let fields = result.document?.fields.compactMap({ "\($0.type.displayText ?? ""): \($0.value?.text ?? "")" }) {
-                        print(fields.joined(separator: "\n"))
-                    }
+                model.configuration.scannerConfiguration = configuration
+            },
+            // Receives the result of every processed frame, including invalid ones.
+            onExtract: { result, image in
+                // Process the result.
 
-                case .everyFrame:
-                    break
+                // Get the status.
+                let status = result.status
 
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error extracting EHIC data: \(error.localizedDescription)")
+                // Only continue when the SDK reports a successful extraction.
+                guard status == .ok || status == .okButInvalidDocument || status == .okButLowConfidenceResults else { return }
+
+                // Get the detection result.
+                let detectionResult = result.documentDetectionResult
+
+                // Get the cropped image.
+                let croppedImage = try? result.croppedImage?.toUIImage()
+
+                // Access the document's fields directly by iterating over them.
+                if let fields = result.document?.fields.compactMap({ "\($0.type.displayText ?? ""): \($0.value?.text ?? "")" }) {
+                    print(fields.joined(separator: "\n"))
                 }
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error extracting EHIC data: \(error.localizedDescription)")
             }
+        )
     }
 }
 

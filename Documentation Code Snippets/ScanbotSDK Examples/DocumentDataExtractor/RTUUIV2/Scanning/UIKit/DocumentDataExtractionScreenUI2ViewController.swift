@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Scanning")
 import ScanbotSDK
 
 class DocumentDataExtractionScreenUI2ViewController: UIViewController {
@@ -58,7 +59,7 @@ class DocumentDataExtractionScreenUI2ViewController: UIViewController {
         configuration.viewFinder.style = SBSDKUI2FinderCorneredStyle(strokeWidth: 3.0)
         
         // Configure the action bar.
-        configuration.actionBar.flashButton.visible = true
+        configuration.actionBar.torchButton.visible = true
         configuration.actionBar.zoomButton.visible = true
         configuration.actionBar.flipCameraButton.visible = false
         
@@ -135,3 +136,4 @@ class DocumentDataExtractionScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Scanning")

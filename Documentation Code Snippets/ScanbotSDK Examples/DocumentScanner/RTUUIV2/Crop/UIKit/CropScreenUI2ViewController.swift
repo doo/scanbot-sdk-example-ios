@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Crop Screen")
 import ScanbotSDK
 
 class CropScreenUI2ViewController: UIViewController {
@@ -20,6 +21,7 @@ class CropScreenUI2ViewController: UIViewController {
             
             // Retrieve the instance of the crop configuration from the main configuration object.
             let cropScreenConfiguration = configuration.screens.cropping
+            cropScreenConfiguration.accessibilityToolbar.visible = true
             
             // For example disable the rotation feature...
             cropScreenConfiguration.toolbar.rotateButton.visible = false
@@ -45,3 +47,4 @@ class CropScreenUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Crop Screen")

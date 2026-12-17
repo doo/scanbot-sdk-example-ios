@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Sound Controller Example")
 import ScanbotSDK
 
 struct SoundControllerSwiftUIView: View {
@@ -37,3 +38,4 @@ struct SoundControllerSwiftUIView: View {
 #Preview {
     SoundControllerSwiftUIView()
 }
+// @EndTag("Sound Controller Example")

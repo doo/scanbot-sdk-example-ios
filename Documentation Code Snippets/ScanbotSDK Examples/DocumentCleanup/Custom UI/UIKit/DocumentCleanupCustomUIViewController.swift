@@ -49,6 +49,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         }
     }
     
+    // @Tag("Creating the Document Cleanup Canvas")
     func showCleanupCanvas(with pickedImage: UIImage) throws {
         
         // Create an image ref from UIImage.
@@ -75,17 +76,6 @@ class DocumentCleanupCustomUIViewController: UIViewController,
             print("Cleanup error: \(error.localizedDescription)")
         }
         
-        // Called when a cleanup run completed with reduced quality because the affected
-        // area exceeded the configured maximum resolution.
-        viewModel.onReducedQuality = {
-            print("The area was cleaned up with reduced quality.")
-        }
-        
-        // Called when a stroke is rejected because the masked area is too large to process.
-        viewModel.onAreaTooLarge = {
-            print("The selected area is too large. Please select a smaller area.")
-        }
-        
         // `SBSDKDocumentCleanupCanvas` renders the image and handles the painting and the
         // pinch-to-zoom gestures. It is a SwiftUI view, so it is embedded in a hosting controller.
         // All surrounding chrome - top bar, toolbar, undo / redo / reset controls and stroke size
@@ -102,6 +92,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         layOutSubviews(canvasView: canvasController.view)
         observeViewModel(viewModel)
     }
+    // @EndTag("Creating the Document Cleanup Canvas")
     
     private func setUpControls() {
         
@@ -159,6 +150,7 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         ])
     }
     
+    // @Tag("Document Cleanup Custom UI View")
     private func observeViewModel(_ viewModel: SBSDKDocumentCleanupCanvasViewModel) {
         
         // `isProcessing` is `true` while a cleanup operation is running.
@@ -216,4 +208,5 @@ class DocumentCleanupCustomUIViewController: UIViewController,
         let cleanedImageRef = viewModel.currentImageRefSnapshot()
         let cleanedImage = try? cleanedImageRef.toUIImage()
     }
+    // @EndTag("Document Cleanup Custom UI View")
 }

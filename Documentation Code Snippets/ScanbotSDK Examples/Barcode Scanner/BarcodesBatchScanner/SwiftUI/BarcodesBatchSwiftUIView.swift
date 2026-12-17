@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Barcode batch scanner")
 import ScanbotSDK
 
 struct BarcodesBatchSwiftUIView: View {
@@ -11,26 +12,24 @@ struct BarcodesBatchSwiftUIView: View {
     // Property to indicate whether you want the scanner to detect barcodes or not.
     @State private var shouldDetectBarcodes = true
     
-    @State private var model: SBSDKBarcodeScannerViewModel = {
-
-        // The barcode formats to be scanned.
-        let formatsToDetect = SBSDKBarcodeFormats.all
-        
-        // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`, passing the desired barcode formats.
-        let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: formatsToDetect)
-        
-        // Create an instance of `SBSDKBarcodeScannerConfiguration`, passing the format configuration.
-        let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
-        
-        // Enable the barcode image extraction.
-        configuration.returnBarcodeImage = true
-        
-        return try! SBSDKBarcodeScannerViewModel(scannerConfiguration: configuration)
-    }()
-    
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onAppear {
+        SBSDKBarcodeScannerView(
+            configuration: { model in
+
+                // The barcode formats to be scanned.
+                let formatsToDetect = SBSDKBarcodeFormats.all
+                
+                // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`, passing the desired barcode formats.
+                let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: formatsToDetect)
+                
+                // Create an instance of `SBSDKBarcodeScannerConfiguration`, passing the format configuration.
+                let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
+                
+                // Enable the barcode image extraction.
+                configuration.returnBarcodeImage = true
+                
+                model.configuration.scannerConfiguration = configuration
+
                 // Enable the view finder.
                 model.configuration.viewFinder.isViewFinderEnabled = true
                 
@@ -48,25 +47,16 @@ struct BarcodesBatchSwiftUIView: View {
 
                 // Set detection rate.
                 model.configuration.userInterface.detectionRate = 5
-                
-                model.baseRuntime.isScanningEnabled = shouldDetectBarcodes
-            }
-            .onChange(of: shouldDetectBarcodes) { newValue in
-                model.baseRuntime.isScanningEnabled = newValue
-            }
-            .onReceive(model.frameEngine.events) { event in
-                switch event {
-                case .validResult(let snapshot, _):
-                    handle(codes: snapshot.barcodes)
-
-                case .everyFrame:
-                    break
-
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
-            }
+            },
+            onScan: { barcodes in
+                handle(codes: barcodes)
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error scanning barcode: \(error.localizedDescription)")
+            },
+            shouldScanBarcodes: { shouldDetectBarcodes }
+        )
     }
     
     func handle(codes: [SBSDKBarcodeItem]) {
@@ -82,3 +72,4 @@ struct BarcodesBatchSwiftUIView: View {
 #Preview {
     BarcodesBatchSwiftUIView()
 }
+// @EndTag("Barcode batch scanner")

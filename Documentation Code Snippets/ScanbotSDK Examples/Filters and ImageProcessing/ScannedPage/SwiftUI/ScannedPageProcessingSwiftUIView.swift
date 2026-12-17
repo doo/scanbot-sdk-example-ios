@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Processing Scanned Page")
 import ScanbotSDK
 
 struct ScannedPageProcessingSwiftUIView: View {
@@ -50,3 +51,4 @@ struct ScannedPageProcessingSwiftUIView: View {
 #Preview {
     ScannedPageProcessingSwiftUIView()
 }
+// @EndTag("Processing Scanned Page")

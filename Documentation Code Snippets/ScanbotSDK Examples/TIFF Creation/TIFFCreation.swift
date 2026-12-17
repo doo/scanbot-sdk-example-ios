@@ -8,6 +8,7 @@
 import Foundation
 import ScanbotSDK
 
+// @Tag("Creating a TIFF from an SBSDKScannedDocument")
 func createTIFF(from scannedDocument: SBSDKScannedDocument) {
     
     // The `SBSDKTIFFGenerator` has parameters where you can define various options,
@@ -26,7 +27,9 @@ func createTIFF(from scannedDocument: SBSDKScannedDocument) {
         print("Error generating TIFF: \(error.localizedDescription)")
     }
 }
+// @EndTag("Creating a TIFF from an SBSDKScannedDocument")
 
+// @Tag("Creating a TIFF from an image")
 func createTIFF(from images: [UIImage]) {
     
     // Specify the file URL where the TIFF will be saved to.
@@ -77,3 +80,4 @@ func createTIFF(from images: [UIImage]) {
         print("Error generating TIFF: \(error.localizedDescription)")
     }
 }
+// @EndTag("Creating a TIFF from an image")

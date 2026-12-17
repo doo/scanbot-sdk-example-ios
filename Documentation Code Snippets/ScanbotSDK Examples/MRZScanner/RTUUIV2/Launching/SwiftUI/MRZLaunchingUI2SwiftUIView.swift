@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 struct MRZLaunchingUI2SwiftUIView: View {
@@ -71,3 +72,4 @@ struct MRZLaunchingUI2SwiftUIView: View {
 #Preview {
     MRZLaunchingUI2SwiftUIView()
 }
+// @EndTag("Launching the scanner")
