@@ -17,6 +17,8 @@ class DocumentScannerMigrationViewController: UIViewController {
         super.viewDidLoad()
     }
     
+    // @Tag("Finder document scanner migration example")
+    // @Tag("Scanner migration example")
     // We will process a scanned document here:
     func processDocument(document: SBSDKScannedDocument) {
         // This is how we can access the document preview image from the SBSDKScannedDocument
@@ -51,7 +53,10 @@ class DocumentScannerMigrationViewController: UIViewController {
         }
         // ..
     }
+    // @EndTag("Scanner migration example")
+    // @EndTag("Finder document scanner migration example")
     
+    // @Tag("Scanner configuration migration example")
     func configExampleDocumentScannerRtuV2() async {
         
         let configuration = SBSDKUI2DocumentScanningFlow()
@@ -112,7 +117,9 @@ class DocumentScannerMigrationViewController: UIViewController {
             print("Error scanning document: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Scanner configuration migration example")
     
+    // @Tag("Finder document configuration migration example")
     func openFinderDocumentScannerRtuV2() async {
         
         let configuration = SBSDKUI2DocumentScanningFlow()
@@ -153,7 +160,9 @@ class DocumentScannerMigrationViewController: UIViewController {
             print("Error scanning document: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Finder document configuration migration example")
     
+    // @Tag("Storage migration example")
     func createFromDocument(_ document: SBSDKDocument) throws -> SBSDKScannedDocument? {
 
         // Create the scanned document using convenience initializer `init(document:documentImageSizeLimit:)`.
@@ -163,4 +172,5 @@ class DocumentScannerMigrationViewController: UIViewController {
         // Return newly created scanned document.
         return scannedDocument
     }
+    // @EndTag("Storage migration example")
 }

@@ -8,39 +8,29 @@ import ScanbotSDK
 
 struct BarcodeClassicUIGeneralConfigurationSwiftUIView: View {
 
-    @State private var model: SBSDKBarcodeScannerViewModel = {
-        return try! SBSDKBarcodeScannerViewModel(scannerConfiguration: .init())
-    }()
-
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onAppear {
-                applyGeneralConfiguration()
-                applyZoomConfiguration()
-                applyEnergyConfiguration()
-                applyViewFinderConfiguration()
+        SBSDKBarcodeScannerView(
+            configuration: { model in
+                applyGeneralConfiguration(of: model)
+                applyZoomConfiguration(of: model)
+                applyEnergyConfiguration(of: model)
+                applyViewFinderConfiguration(of: model)
+            },
+            onScan: { barcodes in
+                // Handle scanned barcodes.
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error scanning barcode: \(error.localizedDescription)")
             }
-            .onReceive(model.frameEngine.events) { event in
-                switch event {
-                case .validResult:
-                    // Handle scanned barcodes.
-                    break
-
-                case .everyFrame:
-                    break
-
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
-            }
+        )
     }
     
-    func applyGeneralConfiguration() {
+    func applyGeneralConfiguration(of model: SBSDKBarcodeScannerViewModel) {
 
         // The general configuration lets you control timings, video settings and behavior etc.
         
-        // Read the current general configuration from the scanner view controller.
+        // Read the current general configuration from the scanner model.
         let generalConfiguration = model.configuration.userInterface
         
         // Modify it to your needs.
@@ -49,12 +39,12 @@ struct BarcodeClassicUIGeneralConfigurationSwiftUIView: View {
         model.camera.keepAliveTimeout = TimeInterval.greatestFiniteMagnitude
     }
     
-    func applyZoomConfiguration() {
+    func applyZoomConfiguration(of model: SBSDKBarcodeScannerViewModel) {
 
-        // The zoom configuration lets you control the zooming behavior of the scanner view controller, e.g.
+        // The zoom configuration lets you control the zooming behavior of the scanner, e.g.
         // if zooming is enabled, the zoom range, the initial zoom factor, discrete zoom steps and zoom related gestures.
 
-        // Read the current zoom configuration from the scanner view controller.
+        // Read the current zoom configuration from the scanner model.
         let camera = model.camera
         
         // Modify it to your needs.
@@ -64,12 +54,12 @@ struct BarcodeClassicUIGeneralConfigurationSwiftUIView: View {
         camera.isPinchToZoomEnabled = true
     }
     
-    func applyEnergyConfiguration() {
+    func applyEnergyConfiguration(of model: SBSDKBarcodeScannerViewModel) {
         
-        // The energy configuration lets you control the energy consumption of the scanner view controller, e.g. by
+        // The energy configuration lets you control the energy consumption of the scanner, e.g. by
         // turning the energy-save-mode on or off, changing the detection rates and the inactivity timeout.
 
-        // Read the current energy configuration from the scanner view controller.
+        // Read the current energy configuration from the scanner model.
         let energyConfiguration = model.configuration.userInterface
         
         // Modify it to your needs.
@@ -78,7 +68,7 @@ struct BarcodeClassicUIGeneralConfigurationSwiftUIView: View {
         energyConfiguration.energySaveDetectionRate = 5
     }
     
-    func applyViewFinderConfiguration() {
+    func applyViewFinderConfiguration(of model: SBSDKBarcodeScannerViewModel) {
         
         // The view finder configuration lets you control the appearance of the view finder,
         // e.g. if it is enabled, its aspect ratio, its colors and style, its offsets and insets and more.

@@ -8,6 +8,7 @@
 import UIKit
 import ScanbotSDK
 
+// @Tag("Example of handling errors")
 func handleError(_ error: Error) {
     
     if (error as? SBSDKError)?.isCanceled == true {
@@ -38,7 +39,9 @@ func handleError(_ error: Error) {
     default: print("Unknown error code with description: \(sdkError.localizedDescription)")
     }
 }
+// @EndTag("Example of handling errors")
 
+// @Tag("Example of isCanceled property")
 func checkCanceledError(_ error: Error) {
     
     // Check if the error represents a canceled operation.
@@ -46,10 +49,12 @@ func checkCanceledError(_ error: Error) {
         print("The operation was cancelled before completion or by the user: \(error.localizedDescription)")
     }
 }
+// @EndTag("Example of isCanceled property")
 
 // MARK: Non-UI Components Result Handling
 
 // Check
+// @Tag("Check: handling results with do-catch")
 func doCatchCheckExample() {
     
     // The image containing a check.
@@ -69,7 +74,9 @@ func doCatchCheckExample() {
         print("Error scanning check: \(error.localizedDescription)")
     }
 }
+// @EndTag("Check: handling results with do-catch")
 
+// @Tag("Check: handling results with try?")
 func optionalTryCheckExample() {
     
     // The image containing a check.
@@ -96,8 +103,10 @@ func optionalTryCheckExample() {
         // as the `error` itself is not available.
     }
 }
+// @EndTag("Check: handling results with try?")
 
 // Document
+// @Tag("Document: handling results with do-catch")
 func doCatchDocumentExample() {
     
     // The image containing a document.
@@ -117,7 +126,9 @@ func doCatchDocumentExample() {
         print("Error scanning a document: \(error.localizedDescription)")
     }
 }
+// @EndTag("Document: handling results with do-catch")
 
+// @Tag("Document: handling results with try?")
 func optionalTryDocumentExample() {
     
     // The image containing a document.
@@ -141,10 +152,12 @@ func optionalTryDocumentExample() {
         // as the `error` itself is not available.
     }
 }
+// @EndTag("Document: handling results with try?")
 
 // MARK: UI Components Result Handling
 
 // Check
+// @Tag("Check: handling results in Ready-to-Use UI Component")
 class CheckRTUUIResultHandlingExampleViewController: UIViewController {
     
     func startScanning() {
@@ -176,7 +189,9 @@ class CheckRTUUIResultHandlingExampleViewController: UIViewController {
         }
     }
 }
+// @EndTag("Check: handling results in Ready-to-Use UI Component")
 
+// @Tag("Check: handling results in Custom UI Component")
 class CheckClassicResultHandlingExampleViewController: UIViewController, SBSDKCheckScannerViewControllerDelegate {
     
     func checkScannerViewController(_ controller: SBSDKCheckScannerViewController,
@@ -201,8 +216,10 @@ class CheckClassicResultHandlingExampleViewController: UIViewController, SBSDKCh
         }
     }
 }
+// @EndTag("Check: handling results in Custom UI Component")
 
 // Document
+// @Tag("Document: handling results in Ready-to-Use UI Component")
 class DocumentRTUUIResultHandlingExampleViewController: UIViewController {
     
     func startScanning() {
@@ -238,7 +255,9 @@ class DocumentRTUUIResultHandlingExampleViewController: UIViewController {
         }
     }
 }
+// @EndTag("Document: handling results in Ready-to-Use UI Component")
 
+// @Tag("Document: handling results in Custom UI Component")
 class DocumentClassicResultHandlingExampleViewController: UIViewController, SBSDKDocumentScannerViewControllerDelegate {
     
     func documentScannerViewController(_ controller: SBSDKDocumentScannerViewController,
@@ -265,3 +284,4 @@ class DocumentClassicResultHandlingExampleViewController: UIViewController, SBSD
         }
     }
 }
+// @EndTag("Document: handling results in Custom UI Component")

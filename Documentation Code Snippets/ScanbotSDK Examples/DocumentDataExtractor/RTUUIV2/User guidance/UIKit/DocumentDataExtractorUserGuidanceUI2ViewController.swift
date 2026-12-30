@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("User guidance")
 import ScanbotSDK
 
 class DocumentDataExtractorUserGuidanceUI2ViewController: UIViewController {
@@ -114,3 +115,4 @@ class DocumentDataExtractorUserGuidanceUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("User guidance")

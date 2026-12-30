@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Zoom And Scrollable Image View Example")
 import ScanbotSDK
 
 class ZoomingImageScrollViewViewController: UIViewController {
@@ -44,3 +45,4 @@ class ZoomingImageScrollViewViewController: UIViewController {
         }
     }
 }
+// @EndTag("Zoom And Scrollable Image View Example")

@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Single Page With Finder Overlay")
 import ScanbotSDK
 
 struct DocumentFinderUI2SwiftUIView: View {
@@ -126,3 +127,4 @@ struct DocumentFinderUI2SwiftUIView: View {
 #Preview {
     DocumentFinderUI2SwiftUIView()
 }
+// @EndTag("Single Page With Finder Overlay")

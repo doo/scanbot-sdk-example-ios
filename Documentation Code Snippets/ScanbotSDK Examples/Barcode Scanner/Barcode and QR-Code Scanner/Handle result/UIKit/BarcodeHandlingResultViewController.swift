@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Handling the result")
 import ScanbotSDK
 
 class BarcodeHandlingResultViewController: UIViewController {
@@ -75,3 +76,4 @@ extension BarcodeHandlingResultViewController: SBSDKBarcodeScannerViewController
         })
     }
 }
+// @EndTag("Handling the result")

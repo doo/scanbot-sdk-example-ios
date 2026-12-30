@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Single scan")
 import ScanbotSDK
 
 struct SingleBarcodeScannerUI2SwiftUIView: View {
@@ -103,3 +104,4 @@ struct SingleBarcodeScannerUI2SwiftUIView: View {
 #Preview {
     SingleBarcodeScannerUI2SwiftUIView()
 }
+// @EndTag("Single scan")

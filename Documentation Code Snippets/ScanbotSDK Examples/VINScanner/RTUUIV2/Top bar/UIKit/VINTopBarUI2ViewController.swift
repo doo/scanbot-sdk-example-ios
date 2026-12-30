@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class VINTopBarUI2ViewController: UIViewController {
@@ -60,3 +61,4 @@ class VINTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

@@ -5,7 +5,9 @@
 //  Created by Rana Sohaib on 19.08.24.
 //
 
+// @Tag("Present Document Scanner")
 import Foundation
+// @Tag("Launching The Scanner")
 import ScanbotSDK
 
 class DocumentLaunchingUI2ViewController: UIViewController {
@@ -37,3 +39,5 @@ class DocumentLaunchingUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Launching The Scanner")
+// @EndTag("Present Document Scanner")

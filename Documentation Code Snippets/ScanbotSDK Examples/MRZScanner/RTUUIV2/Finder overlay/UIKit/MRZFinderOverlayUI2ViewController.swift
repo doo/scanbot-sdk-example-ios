@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 class MRZFinderOverlayUI2ViewController: UIViewController {
@@ -85,3 +86,4 @@ class MRZFinderOverlayUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Finder overlay")

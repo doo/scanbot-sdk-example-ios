@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Multiple scan")
 import ScanbotSDK
 
 struct ScanAndCountBarcodeScannerUI2SwiftUIView: View {
@@ -97,3 +98,4 @@ struct ScanAndCountBarcodeScannerUI2SwiftUIView: View {
 #Preview {
     ScanAndCountBarcodeScannerUI2SwiftUIView()
 }
+// @EndTag("Multiple scan")

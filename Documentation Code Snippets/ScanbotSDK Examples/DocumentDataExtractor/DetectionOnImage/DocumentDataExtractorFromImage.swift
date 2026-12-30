@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Extract from image example")
 import ScanbotSDK
 
 func extractDocumentDataFromImage() {
@@ -42,3 +43,4 @@ func extractDocumentDataFromImage() {
         print("Error extracting document data: \(error.localizedDescription)")
     }
 }
+// @EndTag("Extract from image example")

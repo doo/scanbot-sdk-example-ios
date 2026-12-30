@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 struct DocumentDataExtractorFinderOverlayUI2SwiftUIView: View {
@@ -111,3 +112,4 @@ struct DocumentDataExtractorFinderOverlayUI2SwiftUIView: View {
 #Preview {
     DocumentDataExtractorFinderOverlayUI2SwiftUIView()
 }
+// @EndTag("Finder overlay")

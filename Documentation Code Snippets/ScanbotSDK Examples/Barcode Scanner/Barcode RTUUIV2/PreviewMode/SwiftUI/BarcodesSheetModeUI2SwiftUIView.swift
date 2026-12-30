@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Sheet mode")
 import ScanbotSDK
 
 struct BarcodesSheetModeUI2SwiftUIView: View {
@@ -88,3 +89,4 @@ struct BarcodesSheetModeUI2SwiftUIView: View {
 #Preview {
     BarcodesSheetModeUI2SwiftUIView()
 }
+// @EndTag("Sheet mode")

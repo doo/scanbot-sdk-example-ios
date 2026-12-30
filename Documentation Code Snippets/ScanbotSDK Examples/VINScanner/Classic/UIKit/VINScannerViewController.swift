@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class VINScannerViewController: UIViewController {
@@ -54,3 +55,4 @@ extension VINScannerViewController: SBSDKVINScannerViewControllerDelegate {
         }
     }
 }
+// @EndTag("Custom UI Example")

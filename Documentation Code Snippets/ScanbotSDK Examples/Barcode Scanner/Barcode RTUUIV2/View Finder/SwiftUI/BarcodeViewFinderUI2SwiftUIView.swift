@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Configuring the viewfinder")
 import ScanbotSDK
 
 struct BarcodeViewFinderUI2SwiftUIView: View {
@@ -89,3 +90,4 @@ struct BarcodeViewFinderUI2SwiftUIView: View {
 #Preview {
     BarcodeViewFinderUI2SwiftUIView()
 }
+// @EndTag("Configuring the viewfinder")

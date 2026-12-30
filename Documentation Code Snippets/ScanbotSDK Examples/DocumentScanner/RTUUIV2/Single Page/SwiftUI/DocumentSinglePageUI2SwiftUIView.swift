@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Single Page")
 import ScanbotSDK
 
 struct DocumentSinglePageUI2SwiftUIView: View {
@@ -109,3 +110,4 @@ struct DocumentSinglePageUI2SwiftUIView: View {
 #Preview {
     DocumentSinglePageUI2SwiftUIView()
 }
+// @EndTag("Single Page")

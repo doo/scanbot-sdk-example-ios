@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Find and pick")
 import ScanbotSDK
 
 struct FindAndPickBarcodeScannerUI2SwiftUIView: View {
@@ -58,9 +59,6 @@ struct FindAndPickBarcodeScannerUI2SwiftUIView: View {
         // Enable/Disable the automatic selection.
         usecase.arOverlay.automaticSelectionEnabled = false
 
-        // Enable/Disable the swipe to delete.
-        usecase.sheetContent.swipeToDelete.enabled = true
-
         // Enable/Disable allow partial scan.
         usecase.allowPartialScan = true
 
@@ -99,3 +97,4 @@ struct FindAndPickBarcodeScannerUI2SwiftUIView: View {
 #Preview {
     FindAndPickBarcodeScannerUI2SwiftUIView()
 }
+// @EndTag("Find and pick")

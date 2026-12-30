@@ -4,6 +4,8 @@
 //
 
 import SwiftUI
+// @Tag("Document Quality Analyzer Example")
+// @Tag("Example for analyzing image quality")
 import ScanbotSDK
 
 struct DocumentQualityAnalyzerImageSwiftUIView: View {
@@ -68,3 +70,5 @@ struct DocumentQualityAnalyzerImageSwiftUIView: View {
 #Preview {
     DocumentQualityAnalyzerImageSwiftUIView()
 }
+// @EndTag("Example for analyzing image quality")
+// @EndTag("Document Quality Analyzer Example")

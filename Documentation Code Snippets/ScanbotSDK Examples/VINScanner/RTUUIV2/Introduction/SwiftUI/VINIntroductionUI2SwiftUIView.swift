@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Introduction")
 import ScanbotSDK
 
 struct VINIntroductionUI2SwiftUIView: View {
@@ -31,8 +32,8 @@ struct VINIntroductionUI2SwiftUIView: View {
         // e.g the meter device image.
         configuration.introScreen.image = .vinIntroDefaultImage()
                 
-        // Configure the color of the handler on top.
-        configuration.introScreen.handlerColor = SBSDKUI2Color(colorString: "#EFEFEF")
+        // Configure the color of the handle at the top.
+        configuration.introScreen.handleColor = SBSDKUI2Color(colorString: "#EFEFEF")
 
         // Configure the color of the divider.
         configuration.introScreen.dividerColor = SBSDKUI2Color(colorString: "#EFEFEF")
@@ -99,3 +100,4 @@ struct VINIntroductionUI2SwiftUIView: View {
 #Preview {
     VINIntroductionUI2SwiftUIView()
 }
+// @EndTag("Introduction")

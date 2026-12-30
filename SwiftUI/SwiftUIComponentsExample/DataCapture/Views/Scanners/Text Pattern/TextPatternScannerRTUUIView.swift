@@ -29,11 +29,7 @@ struct TextPatternScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2TextPatternScannerView(configuration: SBSDKUI2TextPatternScannerScreenConfiguration(), completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2TextPatternScannerView(configuration: SBSDKUI2TextPatternScannerScreenConfiguration(), completion: handle)
     }
     
     private func handle(result: SBSDKUI2TextPatternScannerUIResult?, error: Error?) {

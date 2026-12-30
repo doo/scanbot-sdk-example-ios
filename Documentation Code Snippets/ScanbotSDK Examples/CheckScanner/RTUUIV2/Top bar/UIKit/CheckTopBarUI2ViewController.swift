@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Top bar")
 import ScanbotSDK
 
 class CheckTopBarUI2ViewController: UIViewController {
@@ -81,3 +82,4 @@ class CheckTopBarUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Top bar")

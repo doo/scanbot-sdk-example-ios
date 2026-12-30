@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Acknowledge Screen")
 import ScanbotSDK
 
 struct DocumentAcknowledgmentUI2SwiftUIView: View {
@@ -122,3 +123,4 @@ struct DocumentAcknowledgmentUI2SwiftUIView: View {
 #Preview {
     DocumentAcknowledgmentUI2SwiftUIView()
 }
+// @EndTag("Acknowledge Screen")

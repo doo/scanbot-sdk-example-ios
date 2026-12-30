@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 // This is a simple, empty view controller which acts as a container and delegate for the `SBSDKDocumentDataExtractorViewController`.
@@ -115,3 +116,4 @@ extension DocumentDataExtractorViewController: SBSDKDocumentDataExtractorViewCon
         print("Error extracting document data: \(error.localizedDescription)")
     }
 }
+// @EndTag("Custom UI Example")

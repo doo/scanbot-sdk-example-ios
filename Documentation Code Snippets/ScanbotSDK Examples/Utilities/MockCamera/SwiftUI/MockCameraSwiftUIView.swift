@@ -8,30 +8,26 @@ import ScanbotSDK
 
 struct MockCameraSwiftUIView: View {
     
-    @State private var scannerViewModel = try! SBSDKBarcodeScannerViewModel(scannerConfiguration: .init())
-    
     var body: some View {
         // Launch the scanner.
-        SBSDKScannerView(model: scannerViewModel)
-            .onAppear {
+        SBSDKBarcodeScannerView(
+            configuration: { model in
                 // Configure for camera replay.
-                configureMockCamera()
+                configureMockCamera(of: model)
+            },
+            onScan: { barcodes in
+                print("Codes count: \(barcodes.count)")
+            },
+            onFailure: { error in
+                // Handle the error.
+                print("Error scanning barcode: \(error.localizedDescription)")
             }
-            .onReceive(scannerViewModel.frameEngine.events) { event in
-                switch event {
-                case .validResult(let snapshot, _):
-                    print("Codes count: \(snapshot.barcodes.count)")
-                case .everyFrame:
-                    break
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
-            }
+        )
     }
     
-    func configureMockCamera() {
+    func configureMockCamera(of model: SBSDKBarcodeScannerViewModel) {
         
+        // @Tag("Configuring Mock Camera passing URL")
         // Load Image URL.
         // The URL can be a remote or a local URL.
         guard let imageUrl = Bundle.main.url(forResource: "<image_name>",
@@ -42,11 +38,13 @@ struct MockCameraSwiftUIView: View {
         // Or pass nil for `capturedImageURL` to use the current frame of the `imageURL` when capturing a still image.
         // If `refreshOnEachFrame` is set to `true` the image is reloaded/downloaded after each frame.
         // Otherwise the image is loaded only once and reused per frame.
-        scannerViewModel.camera.startReplay(with: SBSDKCameraMockData(label: "Mock Camera",
-                                                                      imageURL: imageUrl,
-                                                                      capturedImageURL: nil,
-                                                                      refreshOnEachFrame: false))
+        model.camera.startReplay(with: SBSDKCameraMockData(label: "Mock Camera",
+                                                           imageURL: imageUrl,
+                                                           capturedImageURL: nil,
+                                                           refreshOnEachFrame: false))
+        // @EndTag("Configuring Mock Camera passing URL")
         
+        // @Tag("Configuring Mock Camera passing image name")
         // Alternatively, you can start replaying the camera feed from an image name
         // (e.g. a bundled image file) instead of a URL. Uncomment this and remove
         // the `startReplay(with:)` call above if you'd rather replay by name.
@@ -56,10 +54,11 @@ struct MockCameraSwiftUIView: View {
         // Otherwise the image is loaded only once and reused per frame.
         //
         // let imageName = "<image_name>"
-        // scannerViewModel.camera.startReplay(with: SBSDKCameraMockData(label: "Mock Camera",
-        //                                                               imageName: imageName,
-        //                                                               capturedImageName: nil,
-        //                                                               refreshOnEachFrame: false))
+        // model.camera.startReplay(with: SBSDKCameraMockData(label: "Mock Camera",
+        //                                                    imageName: imageName,
+        //                                                    capturedImageName: nil,
+        //                                                    refreshOnEachFrame: false))
+        // @EndTag("Configuring Mock Camera passing image name")
     }
 }
 

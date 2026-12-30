@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Palette")
 import ScanbotSDK
 
 class CheckPaletteUI2ViewController: UIViewController {
@@ -90,3 +91,4 @@ class CheckPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

@@ -75,6 +75,8 @@ struct BarcodeScannerClassicView: View {
             finish(barcodes: nil, error: error)
         case .everyFrame:
             break
+        @unknown default:
+            break
         }
     }
     

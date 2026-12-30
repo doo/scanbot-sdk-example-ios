@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Localization")
 import ScanbotSDK
 
 struct DocumentDataExtractorLocalizationUI2SwiftUIView: View {
@@ -110,3 +111,4 @@ struct DocumentDataExtractorLocalizationUI2SwiftUIView: View {
 #Preview {
     DocumentDataExtractorLocalizationUI2SwiftUIView()
 }
+// @EndTag("Localization")

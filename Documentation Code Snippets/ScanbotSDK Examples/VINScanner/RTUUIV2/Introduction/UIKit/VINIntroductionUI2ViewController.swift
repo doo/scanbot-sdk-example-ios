@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Introduction")
 import ScanbotSDK
 
 class VINIntroductionUI2ViewController: UIViewController {
@@ -42,8 +43,8 @@ class VINIntroductionUI2ViewController: UIViewController {
         // e.g the meter device image.
         configuration.introScreen.image = .vinIntroDefaultImage()
                 
-        // Configure the color of the handler on top.
-        configuration.introScreen.handlerColor = SBSDKUI2Color(colorString: "#EFEFEF")
+        // Configure the color of the handle at the top.
+        configuration.introScreen.handleColor = SBSDKUI2Color(colorString: "#EFEFEF")
         
         // Configure the color of the divider.
         configuration.introScreen.dividerColor = SBSDKUI2Color(colorString: "#EFEFEF")
@@ -80,3 +81,4 @@ class VINIntroductionUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Introduction")

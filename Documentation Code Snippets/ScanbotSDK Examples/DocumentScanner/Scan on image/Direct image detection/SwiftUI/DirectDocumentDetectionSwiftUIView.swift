@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Direct document scanning")
 import ScanbotSDK
 
 struct DirectDocumentDetectionSwiftUIView: View {
@@ -71,3 +72,4 @@ struct DirectDocumentDetectionSwiftUIView: View {
 #Preview {
     DirectDocumentDetectionSwiftUIView()
 }
+// @EndTag("Direct document scanning")

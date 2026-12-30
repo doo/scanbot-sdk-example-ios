@@ -14,6 +14,7 @@ struct DocumentCleanupUI2SwiftUIView: View {
     // The message of the last error, if any.
     @State private var errorMessage: String?
     
+    // @Tag("Using Cleanup Screen")
     var body: some View {
         
         if let configuration {
@@ -112,6 +113,7 @@ struct DocumentCleanupUI2SwiftUIView: View {
             errorMessage = error.localizedDescription
         }
     }
+    // @EndTag("Using Cleanup Screen")
 }
 
 #Preview {

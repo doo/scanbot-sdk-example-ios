@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Localization")
 import ScanbotSDK
 
 class CheckLocalizationUI2ViewController: UIViewController {
@@ -76,3 +77,4 @@ class CheckLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

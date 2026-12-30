@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom Cropping UI")
 import ScanbotSDK
 
 class ImageEditingViewController: UIViewController {
@@ -89,3 +90,4 @@ extension ImageEditingViewController: SBSDKImageEditingViewControllerDelegate {
         self.dismiss(animated: true, completion: nil)
     }
 }
+// @EndTag("Custom Cropping UI")

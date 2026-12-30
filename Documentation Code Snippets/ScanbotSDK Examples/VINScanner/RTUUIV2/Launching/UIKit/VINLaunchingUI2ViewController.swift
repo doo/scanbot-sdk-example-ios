@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 class VINLaunchingUI2ViewController: UIViewController {
@@ -39,3 +40,4 @@ class VINLaunchingUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Launching the scanner")

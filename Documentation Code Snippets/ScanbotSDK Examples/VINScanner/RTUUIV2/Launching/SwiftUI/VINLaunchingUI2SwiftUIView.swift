@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 struct VINLaunchingUI2SwiftUIView: View {
@@ -58,3 +59,4 @@ struct VINLaunchingUI2SwiftUIView: View {
 #Preview {
     VINLaunchingUI2SwiftUIView()
 }
+// @EndTag("Launching the scanner")

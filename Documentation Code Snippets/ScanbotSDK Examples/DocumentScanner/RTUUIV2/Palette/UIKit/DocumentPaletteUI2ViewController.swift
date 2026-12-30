@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Palette")
 import ScanbotSDK
 
 class DocumentPaletteUI2ViewController: UIViewController {
@@ -96,3 +97,4 @@ class DocumentPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

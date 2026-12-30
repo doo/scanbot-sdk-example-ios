@@ -29,11 +29,7 @@ struct MRZScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2MRZScannerView(configuration: SBSDKUI2MRZScannerScreenConfiguration(), completion: handle)
-        } catch {
-            state.present(error: error)
-        }
+        scanner = SBSDKUI2MRZScannerView(configuration: SBSDKUI2MRZScannerScreenConfiguration(), completion: handle)
     }
     
     private func handle(result: SBSDKUI2MRZScannerUIResult?, error: Error?) {

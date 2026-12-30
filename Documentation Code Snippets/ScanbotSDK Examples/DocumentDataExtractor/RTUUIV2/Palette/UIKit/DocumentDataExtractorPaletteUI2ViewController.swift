@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Palette")
 import ScanbotSDK
 
 class DocumentDataExtractorPaletteUI2ViewController: UIViewController {
@@ -112,3 +113,4 @@ class DocumentDataExtractorPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

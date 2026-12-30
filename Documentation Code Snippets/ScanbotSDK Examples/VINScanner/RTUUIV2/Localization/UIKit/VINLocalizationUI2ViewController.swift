@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Localization")
 import ScanbotSDK
 
 class VINLocalizationUI2ViewController: UIViewController {
@@ -55,3 +56,4 @@ class VINLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

@@ -8,6 +8,7 @@
 import Foundation
 import ScanbotSDK
 
+// @Tag("Extracting pages from PDF and creating SBSDKScannedDocument")
 func createScannedDocumentFromPDF(pdfURL: URL) {
     
     // Create an instance of the PDF page extractor.
@@ -22,7 +23,9 @@ func createScannedDocumentFromPDF(pdfURL: URL) {
         print("Error creating scanned document from PDF: \(error.localizedDescription)")
     }
 }
+// @EndTag("Extracting pages from PDF and creating SBSDKScannedDocument")
 
+// @Tag("Extracting images from PDF")
 func createImagesFromPDF(pdfURL: URL) {
     
     // Create an instance of the PDF page extractor.
@@ -35,3 +38,4 @@ func createImagesFromPDF(pdfURL: URL) {
     // The `scaleFactor` set above is applied to the images extracted by `extract(from:)`.
     let scaledImages = pageExtractor.extract(from: pdfURL)
 }
+// @EndTag("Extracting images from PDF")

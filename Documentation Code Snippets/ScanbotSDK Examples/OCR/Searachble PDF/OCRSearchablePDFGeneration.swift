@@ -11,6 +11,7 @@ import ScanbotSDK
 
 class OCRSearchablePDFGeneration {
     
+    // @Tag("Searchable PDF from Document")
     func createSearchablePDF(from document: SBSDKScannedDocument) {
         
         // Create a PDF configuration object.
@@ -57,7 +58,9 @@ class OCRSearchablePDFGeneration {
             print("Error generating PDF: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Searchable PDF from Document")
     
+    // @Tag("Searchable PDF from Images")
     func createSearchablePDF(from images: [UIImage]) {
         
         // Create a PDF configuration object.
@@ -123,4 +126,5 @@ class OCRSearchablePDFGeneration {
             print("Error generating PDF: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Searchable PDF from Images")
 }

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("User guidance")
 import ScanbotSDK
 
 class CheckUserGuidanceUI2ViewController: UIViewController {
@@ -92,3 +93,4 @@ class CheckUserGuidanceUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("User guidance")

@@ -4,6 +4,8 @@
 //
 
 import SwiftUI
+// @Tag("Document Straightening in RTU UI Document Scanner")
+// @Tag("Image Enhancement in RTU-UI Document Scanner")
 import ScanbotSDK
 
 struct DocumentImageStraighteningUI2SwiftUIView: View {
@@ -113,3 +115,5 @@ struct DocumentImageStraighteningUI2SwiftUIView: View {
 #Preview {
     DocumentImageStraighteningUI2SwiftUIView()
 }
+// @EndTag("Image Enhancement in RTU-UI Document Scanner")
+// @EndTag("Document Straightening in RTU UI Document Scanner")

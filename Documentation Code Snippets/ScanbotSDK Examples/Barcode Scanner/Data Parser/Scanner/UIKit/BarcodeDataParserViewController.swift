@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Data Parsing")
 import ScanbotSDK
 
 // This is a simple, empty view controller which acts as a container
@@ -103,3 +104,4 @@ extension BarcodeDataParserViewController: SBSDKBarcodeScannerViewControllerDele
         print("Error scanning barcode: \(error.localizedDescription)")
     }
 }
+// @EndTag("Data Parsing")

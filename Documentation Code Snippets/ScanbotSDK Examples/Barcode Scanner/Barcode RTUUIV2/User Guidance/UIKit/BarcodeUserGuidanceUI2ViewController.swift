@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("User guidance")
 import ScanbotSDK
 
 class BarcodeUserGuidanceUI2ViewController: UIViewController {
@@ -64,3 +65,4 @@ class BarcodeUserGuidanceUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("User guidance")

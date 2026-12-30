@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Multi Page")
 import ScanbotSDK
 
 struct DocumentMultiPageUI2SwiftUIView: View {
@@ -103,3 +104,4 @@ struct DocumentMultiPageUI2SwiftUIView: View {
 #Preview {
     DocumentMultiPageUI2SwiftUIView()
 }
+// @EndTag("Multi Page")

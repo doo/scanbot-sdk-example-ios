@@ -12,6 +12,8 @@ class BarcodeGettingStartedUI2ViewController: UIViewController {
     
     func launchRTUUIv2Scanner() {
         
+        // @Tag("Launching the scanner")
+        // @Tag("Present Barcode Scanner")
         Task {
             // Create the default configuration object.
             let configuration = SBSDKUI2BarcodeScannerScreenConfiguration()
@@ -30,6 +32,8 @@ class BarcodeGettingStartedUI2ViewController: UIViewController {
                 print("Error scanning barcode: \(error.localizedDescription)")
             }
         }
+        // @EndTag("Present Barcode Scanner")
+        // @EndTag("Launching the scanner")
     }
     
     func launchRTUUIv2Scanner(json: String) {
@@ -67,6 +71,7 @@ class BarcodeGettingStartedUI2ViewController: UIViewController {
         }
     }
 
+    // @Tag("Handling the result")
     func handleScanResults() {
         
         Task {
@@ -124,4 +129,5 @@ class BarcodeGettingStartedUI2ViewController: UIViewController {
             }
         }
     }
+    // @EndTag("Handling the result")
 }

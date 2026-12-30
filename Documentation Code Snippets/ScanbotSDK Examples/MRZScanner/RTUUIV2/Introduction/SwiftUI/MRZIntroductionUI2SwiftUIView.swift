@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Introduction")
 import ScanbotSDK
 
 struct MRZIntroductionUI2SwiftUIView: View {
@@ -30,8 +31,8 @@ struct MRZIntroductionUI2SwiftUIView: View {
         // Or you can also use our default image.
         configuration.introScreen.image = .mrzIntroDefaultImage()
 
-        // Configure the color of the handler on top.
-        configuration.introScreen.handlerColor = SBSDKUI2Color(colorString: "#EFEFEF")
+        // Configure the color of the handle at the top.
+        configuration.introScreen.handleColor = SBSDKUI2Color(colorString: "#EFEFEF")
 
         // Configure the color of the divider.
         configuration.introScreen.dividerColor = SBSDKUI2Color(colorString: "#EFEFEF")
@@ -103,3 +104,4 @@ struct MRZIntroductionUI2SwiftUIView: View {
 #Preview {
     MRZIntroductionUI2SwiftUIView()
 }
+// @EndTag("Introduction")

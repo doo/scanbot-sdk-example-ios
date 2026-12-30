@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Image Metadata Processor Example")
 import ScanbotSDK
 
 class ImageMetadataProcessorViewController: UIViewController {
@@ -67,3 +68,4 @@ class ImageMetadataProcessorViewController: UIViewController {
         }
     }
 }
+// @EndTag("Image Metadata Processor Example")

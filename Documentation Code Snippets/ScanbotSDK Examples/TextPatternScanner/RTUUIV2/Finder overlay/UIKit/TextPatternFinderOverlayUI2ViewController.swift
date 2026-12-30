@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Finder overlay")
 import ScanbotSDK
 
 class TextPatternFinderOverlayUI2ViewController: UIViewController {
@@ -62,3 +63,4 @@ class TextPatternFinderOverlayUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Finder overlay")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Launching the scanner")
 import ScanbotSDK
 
 class MRZLaunchingUI2ViewController: UIViewController {
@@ -52,3 +53,4 @@ class MRZLaunchingUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Launching the scanner")

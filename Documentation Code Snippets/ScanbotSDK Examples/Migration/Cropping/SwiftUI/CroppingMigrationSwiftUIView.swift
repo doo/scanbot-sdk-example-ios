@@ -6,6 +6,7 @@
 import SwiftUI
 import ScanbotSDK
 
+// @Tag("Cropping migration example")
 struct CroppingMigrationSwiftUIView: View {
 
     @State private var image: UIImage?
@@ -14,6 +15,7 @@ struct CroppingMigrationSwiftUIView: View {
     @State private var croppingConfiguration = SBSDKUI2CroppingStandaloneConfiguration(documentUuid: "<documentUuid>",
                                                                                        pageUuid: "<pageUuid>")
 
+    // @Tag("Cropping configuration migration example")
     @State private var configExampleConfiguration: SBSDKUI2CroppingStandaloneConfiguration = {
         let configuration = SBSDKUI2CroppingStandaloneConfiguration(documentUuid: "<documentUuid>",
                                                                     pageUuid: "<pageUuid>")
@@ -26,6 +28,7 @@ struct CroppingMigrationSwiftUIView: View {
 
         return configuration
     }()
+    // @EndTag("Cropping configuration migration example")
 
     var body: some View {
         VStack {
@@ -95,3 +98,4 @@ struct CroppingMigrationSwiftUIView: View {
 #Preview {
     CroppingMigrationSwiftUIView()
 }
+// @EndTag("Cropping migration example")

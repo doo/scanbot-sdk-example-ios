@@ -32,11 +32,7 @@ struct BarcodeScannerRTUUIView: View {
     
     private func createScannerIfNeeded() {
         guard scanner == nil else { return }
-        do {
-            scanner = try SBSDKUI2BarcodeScannerView(configuration: configuration(), completion: handle)
-        } catch {
-            finish(with: nil, error: error)
-        }
+        scanner = SBSDKUI2BarcodeScannerView(configuration: configuration(), completion: handle)
     }
     
     private func handle(result: SBSDKUI2BarcodeScannerUIResult?, error: Error?) {

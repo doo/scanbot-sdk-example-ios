@@ -8,26 +8,23 @@ import ScanbotSDK
 
 struct BarcodesOverlaySwiftUIView: View {
     
-    @State private var model: SBSDKBarcodeScannerViewModel = {
-        
-        // The barcode formats to be detected.
-        let formatsToDetect = SBSDKBarcodeFormats.all
-        
-        // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`, passing the desired barcode formats.
-        let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: formatsToDetect)
-        
-        // Create an instance of `SBSDKBarcodeScannerConfiguration`, passing the format configuration.
-        let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
-        
-        // Enable the barcode image extraction.
-        configuration.returnBarcodeImage = true
-        
-        return try! SBSDKBarcodeScannerViewModel(scannerConfiguration: configuration)
-    }()
-    
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onAppear {
+        SBSDKBarcodeScannerView(
+            configuration: { model in
+                
+                // The barcode formats to be detected.
+                let formatsToDetect = SBSDKBarcodeFormats.all
+                
+                // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`, passing the desired barcode formats.
+                let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: formatsToDetect)
+                
+                // Create an instance of `SBSDKBarcodeScannerConfiguration`, passing the format configuration.
+                let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
+                
+                // Enable the barcode image extraction.
+                configuration.returnBarcodeImage = true
+                
+                model.configuration.scannerConfiguration = configuration
                 
                 // Enable the barcodes tracking overlay.
                 model.trackingOverlay.isTrackingOverlayEnabled = true
@@ -71,6 +68,7 @@ struct BarcodesOverlaySwiftUIView: View {
                     let sourceImage = try? barcode.sourceImage?.toUIImage()
                 })
             }
+        )
     }
 }
 

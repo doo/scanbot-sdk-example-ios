@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class CreditCardScannerViewController: UIViewController {
@@ -77,3 +78,4 @@ extension CreditCardScannerViewController: SBSDKCreditCardScannerViewControllerD
         }
     }
 }
+// @EndTag("Custom UI Example")

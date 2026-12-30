@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Localization")
 import ScanbotSDK
 
 class DocumentDataExtractorLocalizationUI2ViewController: UIViewController {
@@ -98,3 +99,4 @@ class DocumentDataExtractorLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

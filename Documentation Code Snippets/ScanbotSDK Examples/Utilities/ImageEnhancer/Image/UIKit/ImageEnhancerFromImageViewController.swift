@@ -6,6 +6,8 @@
 //
 
 import UIKit
+// @Tag("Document Straightening on an Image")
+// @Tag("Image Enhancement on an Image")
 import ScanbotSDK
 
 class ImageEnhancerFromImageViewController: UIViewController,
@@ -64,12 +66,14 @@ class ImageEnhancerFromImageViewController: UIViewController,
             let imageRef = SBSDKImageRef.fromUIImage(image: image)
             
             // Straighten the image using the document straightener.
-            let straightendedImageRef = try straightener.run(image: imageRef,
-                                                             parameters: parameters,
-                                                             priorCornersNormalized: corners)
+            let straightendedImageRef = try straightener.runWithPriorCorners(image: imageRef,
+                                                                             priorCornersNormalized: corners,
+                                                                             parameters: parameters)
         }
         catch {
             print("Failed to straighten image: \(error.localizedDescription)")
         }
     }
 }
+// @EndTag("Image Enhancement on an Image")
+// @EndTag("Document Straightening on an Image")

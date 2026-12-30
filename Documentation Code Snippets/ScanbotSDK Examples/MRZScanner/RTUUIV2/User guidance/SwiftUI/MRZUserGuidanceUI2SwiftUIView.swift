@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("User guidance")
 import ScanbotSDK
 
 struct MRZUserGuidanceUI2SwiftUIView: View {
@@ -95,3 +96,4 @@ struct MRZUserGuidanceUI2SwiftUIView: View {
 #Preview {
     MRZUserGuidanceUI2SwiftUIView()
 }
+// @EndTag("User guidance")

@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class MRZScannerViewController: UIViewController {
@@ -51,4 +52,5 @@ extension MRZScannerViewController: SBSDKMRZScannerViewControllerDelegate {
         print("Error scanning MRZ: \(error.localizedDescription)")
     }
 }
+// @EndTag("Custom UI Example")
 

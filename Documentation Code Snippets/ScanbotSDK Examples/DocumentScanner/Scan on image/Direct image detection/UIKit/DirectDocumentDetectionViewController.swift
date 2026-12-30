@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Direct document scanning")
 import ScanbotSDK
 
 class DirectDocumentDetectionViewController: UIViewController,
@@ -65,3 +66,4 @@ class DirectDocumentDetectionViewController: UIViewController,
         }
     }
 }
+// @EndTag("Direct document scanning")

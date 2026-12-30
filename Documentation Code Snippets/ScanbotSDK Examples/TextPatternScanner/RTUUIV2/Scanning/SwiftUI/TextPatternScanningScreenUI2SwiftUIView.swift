@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Scanning")
 import ScanbotSDK
 
 struct TextPatternScanningScreenUI2SwiftUIView: View {
@@ -107,3 +108,4 @@ struct TextPatternScanningScreenUI2SwiftUIView: View {
 #Preview {
     TextPatternScanningScreenUI2SwiftUIView()
 }
+// @EndTag("Scanning")

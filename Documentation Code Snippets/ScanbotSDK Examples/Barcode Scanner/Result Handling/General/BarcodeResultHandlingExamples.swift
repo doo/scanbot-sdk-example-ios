@@ -10,6 +10,7 @@ import ScanbotSDK
 
 class BarcodeResultHandlingGeneral {
     
+    // @Tag("Example of handling errors")
     func handleError(_ error: Error) {
         
         print("Error: \(error.localizedDescription)")
@@ -35,7 +36,9 @@ class BarcodeResultHandlingGeneral {
         default: print("Unknown error code with description: \(sdkError.localizedDescription)")
         }
     }
+    // @EndTag("Example of handling errors")
     
+    // @Tag("Example of isCanceled property")
     func checkCanceledError(_ error: Error) {
         
         // We can safely assume that only `SBSDKErrors` are thrown
@@ -46,9 +49,11 @@ class BarcodeResultHandlingGeneral {
             print("The operation was cancelled before completion or by the user: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Example of isCanceled property")
     
     func doCatchExample() {
         
+        // @Tag("Handling results with do-catch")
         // The image containing a barcode.
         guard let image = UIImage(named: "barcodeImage") else { return }
 
@@ -65,10 +70,12 @@ class BarcodeResultHandlingGeneral {
         catch {
             print("Error scanning barcode: \(error.localizedDescription)")
         }
+        // @EndTag("Handling results with do-catch")
     }
 
     func optionalTryExample() {
         
+        // @Tag("Handling results with try?")
         // The image containing a barcode.
         guard let image = UIImage(named: "barcodeImage") else { return }
         
@@ -89,10 +96,12 @@ class BarcodeResultHandlingGeneral {
             // Note: Here you do not have any information about the error contrary to the `do-catch`
             // as the `error` itself is not available.
         }
+        // @EndTag("Handling results with try?")
     }
 }
 
 // RTU-UI
+// @Tag("Example of handling results in Ready-To-Use UI component")
 class BarcodeRTUUIResultHandlingExampleViewController: UIViewController {
     
     func startScanning() {
@@ -123,8 +132,10 @@ class BarcodeRTUUIResultHandlingExampleViewController: UIViewController {
         }
     }
 }
+// @EndTag("Example of handling results in Ready-To-Use UI component")
 
 // Classic
+// @Tag("Example of handling results in Classic component")
 class BarcodeClassicResultHandlingExampleViewController: UIViewController, SBSDKBarcodeScannerViewControllerDelegate {
     
     func barcodeScannerController(_ controller: SBSDKBarcodeScannerViewController,
@@ -148,3 +159,4 @@ class BarcodeClassicResultHandlingExampleViewController: UIViewController, SBSDK
         }
     }
 }
+// @EndTag("Example of handling results in Classic component")

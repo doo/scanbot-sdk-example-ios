@@ -8,6 +8,7 @@
 import Foundation
 import ScanbotSDK
 
+// @Tag("Storing and retrieving an SBSDKScannedDocument")
 func createScannedDocument(with images: [UIImage]) {
     
     do {
@@ -95,6 +96,7 @@ func removePDFFromScannedDocument(with scannedDocument: SBSDKScannedDocument) {
         SBSDKLog.logError("Failed to remove a PDF at \(scannedDocument.pdfURI)")
     }
 }
+// @EndTag("Storing and retrieving an SBSDKScannedDocument")
 
 func removeTIFFFromScannedDocument(with scannedDocument: SBSDKScannedDocument) {
     // Create a file manager instance.

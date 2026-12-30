@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Localization")
 import ScanbotSDK
 
 class CreditCardLocalizationUI2ViewController: UIViewController {
@@ -60,3 +61,4 @@ class CreditCardLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

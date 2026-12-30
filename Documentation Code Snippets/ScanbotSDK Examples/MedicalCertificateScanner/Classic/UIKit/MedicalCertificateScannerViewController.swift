@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Custom UI Example")
 import ScanbotSDK
 
 class MedicalCertificateScannerViewController: UIViewController {
@@ -52,3 +53,4 @@ extension MedicalCertificateScannerViewController: SBSDKMedicalCertificateScanne
         print("Error scanning Medical certificate: \(error.localizedDescription)")
     }
 }
+// @EndTag("Custom UI Example")

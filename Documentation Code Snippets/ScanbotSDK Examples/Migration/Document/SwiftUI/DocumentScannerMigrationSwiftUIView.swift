@@ -6,6 +6,8 @@
 import SwiftUI
 import ScanbotSDK
 
+// @Tag("Finder document scanner migration example")
+// @Tag("Scanner migration example")
 // With RTU UI v.2.0 we don't need to implement a delegate in our ViewController anymore
 struct DocumentScannerMigrationSwiftUIView: View {
 
@@ -21,6 +23,7 @@ struct DocumentScannerMigrationSwiftUIView: View {
         return configuration
     }()
 
+    // @Tag("Scanner configuration migration example")
     @State private var configExampleConfiguration: SBSDKUI2DocumentScanningFlow = {
         let configuration = SBSDKUI2DocumentScanningFlow()
 
@@ -68,7 +71,9 @@ struct DocumentScannerMigrationSwiftUIView: View {
 
         return configuration
     }()
+    // @EndTag("Scanner configuration migration example")
 
+    // @Tag("Finder document configuration migration example")
     @State private var finderConfiguration: SBSDKUI2DocumentScanningFlow = {
         let configuration = SBSDKUI2DocumentScanningFlow()
 
@@ -96,6 +101,7 @@ struct DocumentScannerMigrationSwiftUIView: View {
 
         return configuration
     }()
+    // @EndTag("Finder document configuration migration example")
 
     var body: some View {
         VStack {
@@ -136,6 +142,7 @@ struct DocumentScannerMigrationSwiftUIView: View {
         activeScannerScreen = .finder
     }
 
+    // @Tag("Storage migration example")
     func createFromDocument(_ document: SBSDKDocument) throws -> SBSDKScannedDocument? {
 
         // Create the scanned document using convenience initializer `init(document:documentImageSizeLimit:)`.
@@ -145,6 +152,7 @@ struct DocumentScannerMigrationSwiftUIView: View {
         // Return newly created scanned document.
         return scannedDocument
     }
+    // @EndTag("Storage migration example")
 
     func configuration(for screen: ScannerScreen) -> SBSDKUI2DocumentScanningFlow {
         switch screen {
@@ -190,3 +198,5 @@ struct DocumentScannerMigrationSwiftUIView: View {
 #Preview {
     DocumentScannerMigrationSwiftUIView()
 }
+// @EndTag("Scanner migration example")
+// @EndTag("Finder document scanner migration example")

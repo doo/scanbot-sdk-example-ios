@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Sound Controller Example")
 import ScanbotSDK
 
 class SoundControllerViewController: UIViewController {
@@ -29,3 +30,4 @@ class SoundControllerViewController: UIViewController {
         soundController.playCustomSound(from: url)
     }
 }
+// @EndTag("Sound Controller Example")

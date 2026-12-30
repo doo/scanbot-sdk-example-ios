@@ -1,80 +1,64 @@
-//
-//  BarcodeScanAndCountSwiftUIView.swift
-//  ScanbotSDK Examples
-//
-
 import SwiftUI
 import ScanbotSDK
 
 struct BarcodeScanAndCountSwiftUIView: View {
-    
-    @State private var model: SBSDKBarcodeScanAndCountViewModel = {
-        
-        // The barcode formats to be detected.
-        let formatsToDetect = SBSDKBarcodeFormats.all
-        
-        // Create an instance of `SBSDKBarcodeFormatCommonConfiguration`.
-        let formatConfiguration = SBSDKBarcodeFormatCommonConfiguration(formats: formatsToDetect)
-        
-        // Create an instance of `SBSDKBarcodeScannerConfiguration`.
-        let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [formatConfiguration])
-        
-        // Enable the barcode image extraction.
-        configuration.returnBarcodeImage = true
-        
-        return try! SBSDKBarcodeScanAndCountViewModel(scannerConfiguration: configuration)
-    }()
-    
+    @State private var barcodes: [SBSDKBarcodeItem] = []
+    @State private var errorMessage: String?
+    @State private var statusText = "Ready to scan"
+
     var body: some View {
-        SBSDKScannerView(model: model)
-            .onAppear {
-                
-                // Create a new instance of the polygon style.
-                let polygonStyle = SBSDKScanAndCountPolygonStyle()
-                
-                // Enable the barcode polygon overlay.
-                polygonStyle.polygonDrawingEnabled = true
-                
-                // Set the color for the results overlay polygons.
-                polygonStyle.polygonColor = UIColor(red: 0, green: 0.81, blue: 0.65, alpha: 0.8)
-                
-                // Set the color for the polygon's fill.
-                polygonStyle.polygonFillColor = UIColor(red: 0, green: 0.81, blue: 0.65, alpha: 0.2)
-                
-                // Set the line width for the polygon.
-                polygonStyle.lineWidth = 2
-                
-                // Set the corner radius for the polygon.
-                polygonStyle.cornerRadius = 8
-                
-                // Set the polygon style to apply it.
-                model.configuration.polygonStyle = polygonStyle
-                
-                // Set the capture mode of the scanner.
+        SBSDKBarcodeScanAndCountView(
+            configuration: { model in
+                let configuration = SBSDKBarcodeScannerConfiguration(barcodeFormatConfigurations: [
+                    SBSDKBarcodeFormatCommonConfiguration(formats: SBSDKBarcodeFormats.all)
+                ])
+                configuration.returnBarcodeImage = true
+                model.configuration.scannerConfiguration = configuration
+                let style = SBSDKScanAndCountPolygonStyle()
+                style.polygonDrawingEnabled = true
+                style.polygonColor = UIColor(red: 0, green: 0.81, blue: 0.65, alpha: 0.8)
+                style.polygonFillColor = UIColor(red: 0, green: 0.81, blue: 0.65, alpha: 0.2)
+                style.lineWidth = 2
+                style.cornerRadius = 8
+                model.configuration.polygonStyle = style
                 model.configuration.captureMode = .capturedImage
+            },
+            cameraPermissionDeniedContent: { AnyView(Text("Enable camera access in Settings to scan barcodes.")) },
+            onScan: {
+                barcodes = $0
+                statusText = "Captured \($0.count) barcodes"
+            },
+            onFailure: { errorMessage = $0.localizedDescription },
+            onStartScanning: { statusText = "Scanning barcodes" },
+            filterBarcodes: { $0.filter { !$0.text.isEmpty } },
+            polygonStyle: { code in
+                let style = SBSDKScanAndCountPolygonStyle()
+                let color: UIColor = code.text.isEmpty ? .systemOrange : .systemGreen
+                style.polygonDrawingEnabled = true
+                style.polygonColor = color
+                style.polygonFillColor = color.withAlphaComponent(0.2)
+                style.lineWidth = 2
+                style.cornerRadius = 8
+                return style
+            },
+            overlay: { code in
+                let label = UILabel()
+                label.text = code.text
+                label.textColor = .white
+                label.backgroundColor = .black.withAlphaComponent(0.7)
+                label.textAlignment = .center
+                label.sizeToFit()
+                return label
             }
-            .onReceive(model.frameEngine.events) { event in
-                switch event {
-                case .capturedResult(let result, _):
-                    handle(codes: result.barcodes)
-
-                case .everyFrame, .validResult:
-                    break
-
-                case .failure(let error):
-                    // Handle the error.
-                    print("Error scanning barcode: \(error.localizedDescription)")
-                }
+        )
+        .overlay(alignment: .bottom) {
+            VStack {
+                Text(statusText)
+                ForEach(barcodes.indices, id: \.self) { index in Text(barcodes[index].text) }
+                if let errorMessage { Text(errorMessage) }
             }
-    }
-    
-    func handle(codes: [SBSDKBarcodeItem]) {
-        // Process the detected barcodes.
-        print(codes)
-        
-        for code in codes {
-            // Get the source image.
-            let sourceImage = try? code.sourceImage?.toUIImage()
+            .padding()
+            .background(.regularMaterial)
         }
     }
 }

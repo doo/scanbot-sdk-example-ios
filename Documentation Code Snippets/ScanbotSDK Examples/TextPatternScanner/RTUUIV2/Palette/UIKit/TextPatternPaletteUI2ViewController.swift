@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Palette")
 import ScanbotSDK
 
 class TextPatternPaletteUI2ViewController: UIViewController {
@@ -73,3 +74,4 @@ class TextPatternPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

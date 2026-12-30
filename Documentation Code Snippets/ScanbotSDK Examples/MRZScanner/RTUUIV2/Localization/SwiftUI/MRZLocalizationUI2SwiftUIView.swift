@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Localization")
 import ScanbotSDK
 
 struct MRZLocalizationUI2SwiftUIView: View {
@@ -79,3 +80,4 @@ struct MRZLocalizationUI2SwiftUIView: View {
 #Preview {
     MRZLocalizationUI2SwiftUIView()
 }
+// @EndTag("Localization")

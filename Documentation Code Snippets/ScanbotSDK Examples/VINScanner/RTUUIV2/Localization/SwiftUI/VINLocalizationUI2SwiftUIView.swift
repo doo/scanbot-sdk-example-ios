@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Localization")
 import ScanbotSDK
 
 struct VINLocalizationUI2SwiftUIView: View {
@@ -74,3 +75,4 @@ struct VINLocalizationUI2SwiftUIView: View {
 #Preview {
     VINLocalizationUI2SwiftUIView()
 }
+// @EndTag("Localization")

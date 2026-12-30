@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Scanning")
 import ScanbotSDK
 
 struct MRZScanningScreenUI2SwiftUIView: View {
@@ -99,3 +100,4 @@ struct MRZScanningScreenUI2SwiftUIView: View {
 #Preview {
     MRZScanningScreenUI2SwiftUIView()
 }
+// @EndTag("Scanning")

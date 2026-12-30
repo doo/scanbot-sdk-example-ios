@@ -24,6 +24,7 @@ class MockCameraViewController: UIViewController {
     
     func configureMockCamera() {
         
+        // @Tag("Configuring Mock Camera passing URL")
         // Load Image URL.
         // The URL can be a remote or a local URL.
         guard let imageUrl = Bundle.main.url(forResource: "<image_name>",
@@ -38,7 +39,9 @@ class MockCameraViewController: UIViewController {
                                                                                            imageURL: imageUrl,
                                                                                            capturedImageURL: nil,
                                                                                            refreshOnEachFrame: false))
+        // @EndTag("Configuring Mock Camera passing URL")
         
+        // @Tag("Configuring Mock Camera passing image name")
         // Alternatively, you can start replaying the camera feed from an image name
         // (e.g. a bundled image file) instead of a URL. Uncomment this and remove
         // the `startReplay(with:)` call above if you'd rather replay by name.
@@ -52,6 +55,7 @@ class MockCameraViewController: UIViewController {
         //                                                                                    imageName: imageName,
         //                                                                                    capturedImageName: nil,
         //                                                                                    refreshOnEachFrame: false))
+        // @EndTag("Configuring Mock Camera passing image name")
     }
     
     func launchScanner() {

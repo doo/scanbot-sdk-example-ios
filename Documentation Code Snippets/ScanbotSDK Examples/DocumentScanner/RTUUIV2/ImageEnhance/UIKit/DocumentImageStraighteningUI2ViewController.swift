@@ -6,6 +6,8 @@
 //
 
 import Foundation
+// @Tag("Document Straightening in RTU UI Document Scanner")
+// @Tag("Image Enhancement in RTU-UI Document Scanner")
 import ScanbotSDK
 
 class DocumentImageStraighteningUI2ViewController: UIViewController {
@@ -90,3 +92,5 @@ class DocumentImageStraighteningUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Image Enhancement in RTU-UI Document Scanner")
+// @EndTag("Document Straightening in RTU UI Document Scanner")

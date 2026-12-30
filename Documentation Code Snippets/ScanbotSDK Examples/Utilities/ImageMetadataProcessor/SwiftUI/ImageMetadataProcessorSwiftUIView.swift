@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Image Metadata Processor Example")
 import ScanbotSDK
 
 struct ImageMetadataProcessorSwiftUIView: View {
@@ -75,3 +76,4 @@ struct ImageMetadataProcessorSwiftUIView: View {
 #Preview {
     ImageMetadataProcessorSwiftUIView()
 }
+// @EndTag("Image Metadata Processor Example")

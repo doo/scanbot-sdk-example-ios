@@ -56,6 +56,7 @@ struct BarcodeImageResultHandlingSwiftUIView: View {
     }
     
     // Handle the resulting barcode item's image.
+    // @Tag("Handling image results")
     func handle(barcode: SBSDKBarcodeItem) {
         
         // Make sure to set `returnBarcodeImage` to true in `SBSDKBarcodeScannerConfiguration` when setting up the scanner.
@@ -81,6 +82,7 @@ struct BarcodeImageResultHandlingSwiftUIView: View {
             print("Error handling barcode image: \(error.localizedDescription)")
         }
     }
+    // @EndTag("Handling image results")
 }
 
 #Preview {

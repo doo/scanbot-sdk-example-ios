@@ -5,6 +5,7 @@
 //  Created by Sebastian Husche on 14.05.24.
 //
 import Foundation
+// @Tag("Localization")
 import ScanbotSDK
 
 class BarcodeLocalizationUI2ViewController: UIViewController {
@@ -57,3 +58,4 @@ class BarcodeLocalizationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Localization")

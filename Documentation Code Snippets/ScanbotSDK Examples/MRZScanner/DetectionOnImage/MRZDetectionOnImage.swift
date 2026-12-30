@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Scan from image example")
 import ScanbotSDK
 
 func scanMRZOnImage() {
@@ -43,3 +44,4 @@ func scanMRZOnImage() {
         print("Error scanning MRZ: \(error.localizedDescription)")
     }
 }
+// @EndTag("Scan from image example")

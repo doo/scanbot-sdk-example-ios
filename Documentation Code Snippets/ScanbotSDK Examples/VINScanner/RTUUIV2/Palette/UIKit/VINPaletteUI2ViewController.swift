@@ -6,6 +6,7 @@
 //
 
 import UIKit
+// @Tag("Palette")
 import ScanbotSDK
 
 class VINPaletteUI2ViewController: UIViewController {
@@ -69,3 +70,4 @@ class VINPaletteUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Palette")

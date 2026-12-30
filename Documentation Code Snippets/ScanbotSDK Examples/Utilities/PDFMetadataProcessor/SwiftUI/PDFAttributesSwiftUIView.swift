@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("PDF Metadata Processor Example")
 import ScanbotSDK
 
 struct PDFAttributesSwiftUIView: View {
@@ -43,3 +44,4 @@ struct PDFAttributesSwiftUIView: View {
 #Preview {
     PDFAttributesSwiftUIView()
 }
+// @EndTag("PDF Metadata Processor Example")

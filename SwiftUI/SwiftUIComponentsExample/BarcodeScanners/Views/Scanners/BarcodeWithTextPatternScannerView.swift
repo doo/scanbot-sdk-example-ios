@@ -126,6 +126,8 @@ struct BarcodeWithTextPatternScannerView: View {
             state.present(error: error)
         case .everyFrame:
             break
+        @unknown default:
+            break
         }
     }
     

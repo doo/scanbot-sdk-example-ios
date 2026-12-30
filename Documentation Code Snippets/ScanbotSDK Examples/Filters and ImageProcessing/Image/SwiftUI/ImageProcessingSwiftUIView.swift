@@ -4,6 +4,7 @@
 //
 
 import SwiftUI
+// @Tag("Processing an image")
 import ScanbotSDK
 
 struct ImageProcessingSwiftUIView: View {
@@ -50,3 +51,4 @@ struct ImageProcessingSwiftUIView: View {
 #Preview {
     ImageProcessingSwiftUIView()
 }
+// @EndTag("Processing an image")
